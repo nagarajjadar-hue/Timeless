@@ -1,6 +1,7 @@
 // ==========================================
 // TIMELESS - DEEPIKA MEMORY PUZZLE ❤️
 // PHOTO REVEAL + CELEBRATION ANIMATION
+// MOBILE BUTTON VISIBILITY FIX
 // ==========================================
 
 const puzzleBoard = document.getElementById("puzzleBoard");
@@ -21,11 +22,8 @@ let activePointerId = null;
 // ==========================================
 
 async function loadPuzzle() {
-
     try {
-
-        puzzleMessage.textContent =
-            "Loading your beautiful memory...";
+        puzzleMessage.textContent = "Loading your beautiful memory...";
 
         const response = await fetch("/api/puzzle-photos");
 
@@ -39,8 +37,7 @@ async function loadPuzzle() {
             throw new Error("No photos available");
         }
 
-        const previousPhoto =
-            localStorage.getItem("timelessLastPhoto");
+        const previousPhoto = localStorage.getItem("timelessLastPhoto");
 
         let availablePhotos = photos.filter(
             photo => photo !== previousPhoto
@@ -61,21 +58,17 @@ async function loadPuzzle() {
         image.onload = startPuzzle;
 
         image.onerror = function () {
-            puzzleMessage.textContent =
-                "Unable to load your photo.";
+            puzzleMessage.textContent = "Unable to load your photo.";
         };
 
         image.src = photoURL;
 
     } catch (error) {
-
         console.error("Puzzle error:", error);
 
         puzzleMessage.textContent =
             "Something went wrong while loading the puzzle.";
-
     }
-
 }
 
 
@@ -84,23 +77,16 @@ async function loadPuzzle() {
 // ==========================================
 
 function startPuzzle() {
-
     pieces = [0, 1, 2, 3, 4, 5, 6, 7, 8];
 
     for (let i = pieces.length - 1; i > 0; i--) {
-
         const j = Math.floor(Math.random() * (i + 1));
 
-        [pieces[i], pieces[j]] =
-            [pieces[j], pieces[i]];
-
+        [pieces[i], pieces[j]] = [pieces[j], pieces[i]];
     }
 
     if (pieces.every((value, index) => value === index)) {
-
-        [pieces[0], pieces[1]] =
-            [pieces[1], pieces[0]];
-
+        [pieces[0], pieces[1]] = [pieces[1], pieces[0]];
     }
 
     moves = 0;
@@ -111,13 +97,17 @@ function startPuzzle() {
 
     puzzleBoard.classList.remove("completed");
 
-    updateMoves();
+    const oldButton = document.getElementById("continueToSurprise");
+    if (oldButton) oldButton.remove();
 
+    const oldMoveMessage = document.getElementById("completionMoveMessage");
+    if (oldMoveMessage) oldMoveMessage.remove();
+
+    updateMoves();
     renderPuzzle();
 
     puzzleMessage.textContent =
         "Drag one piece onto another to swap their positions, Deepu. ❤️";
-
 }
 
 
@@ -126,31 +116,24 @@ function startPuzzle() {
 // ==========================================
 
 function renderPuzzle() {
-
     puzzleBoard.innerHTML = "";
 
     pieces.forEach((pieceNumber, position) => {
-
         const piece = document.createElement("div");
 
         piece.className = "puzzle-piece";
-
         piece.dataset.position = position;
 
         const row = Math.floor(pieceNumber / 3);
-
         const column = pieceNumber % 3;
 
-        piece.style.backgroundImage =
-            `url("${photoURL}")`;
-
+        piece.style.backgroundImage = `url("${photoURL}")`;
         piece.style.backgroundSize = "300% 300%";
 
         piece.style.backgroundPosition =
             `${column * 50}% ${row * 50}%`;
 
         piece.style.touchAction = "none";
-
         piece.style.cursor = "grab";
 
         if (selectedPiece === position) {
@@ -158,9 +141,7 @@ function renderPuzzle() {
         }
 
         puzzleBoard.appendChild(piece);
-
     });
-
 }
 
 
@@ -169,9 +150,7 @@ function renderPuzzle() {
 // ==========================================
 
 function swapPieces(firstPosition, secondPosition) {
-
     if (puzzleCompleted) return;
-
     if (firstPosition === secondPosition) return;
 
     if (
@@ -186,21 +165,16 @@ function swapPieces(firstPosition, secondPosition) {
     const temp = pieces[firstPosition];
 
     pieces[firstPosition] = pieces[secondPosition];
-
     pieces[secondPosition] = temp;
 
     moves++;
 
     selectedPiece = null;
-
     draggedPiece = null;
 
     updateMoves();
-
     renderPuzzle();
-
     checkPuzzleComplete();
-
 }
 
 
@@ -209,7 +183,6 @@ function swapPieces(firstPosition, secondPosition) {
 // ==========================================
 
 function findPieceAtPoint(x, y) {
-
     const element = document.elementFromPoint(x, y);
 
     if (!element) return null;
@@ -221,7 +194,6 @@ function findPieceAtPoint(x, y) {
     }
 
     return piece;
-
 }
 
 
@@ -230,7 +202,6 @@ function findPieceAtPoint(x, y) {
 // ==========================================
 
 puzzleBoard.addEventListener("pointerdown", function (event) {
-
     if (puzzleCompleted) return;
 
     const piece = event.target.closest(".puzzle-piece");
@@ -240,14 +211,12 @@ puzzleBoard.addEventListener("pointerdown", function (event) {
     event.preventDefault();
 
     draggedPiece = piece;
-
     activePointerId = event.pointerId;
 
     piece.classList.add("dragging");
 
     puzzleMessage.textContent =
         "Now drop it onto another piece!";
-
 });
 
 
@@ -256,9 +225,7 @@ puzzleBoard.addEventListener("pointerdown", function (event) {
 // ==========================================
 
 document.addEventListener("pointerup", function (event) {
-
     if (draggedPiece === null) return;
-
     if (event.pointerId !== activePointerId) return;
 
     const sourcePosition =
@@ -268,30 +235,20 @@ document.addEventListener("pointerup", function (event) {
         findPieceAtPoint(event.clientX, event.clientY);
 
     if (targetPiece) {
-
         const targetPosition =
             Number(targetPiece.dataset.position);
 
         if (sourcePosition !== targetPosition) {
-
             swapPieces(sourcePosition, targetPosition);
-
         } else {
-
             draggedPiece.classList.remove("dragging");
-
         }
-
     } else {
-
         draggedPiece.classList.remove("dragging");
-
     }
 
     draggedPiece = null;
-
     activePointerId = null;
-
 });
 
 
@@ -300,7 +257,6 @@ document.addEventListener("pointerup", function (event) {
 // ==========================================
 
 document.addEventListener("pointercancel", function (event) {
-
     if (event.pointerId !== activePointerId) return;
 
     if (draggedPiece) {
@@ -308,9 +264,7 @@ document.addEventListener("pointercancel", function (event) {
     }
 
     draggedPiece = null;
-
     activePointerId = null;
-
 });
 
 
@@ -319,33 +273,24 @@ document.addEventListener("pointercancel", function (event) {
 // ==========================================
 
 puzzleBoard.addEventListener("click", function (event) {
-
     const piece = event.target.closest(".puzzle-piece");
 
     if (!piece || puzzleCompleted) return;
-
     if (draggedPiece !== null) return;
 
     const position = Number(piece.dataset.position);
 
     if (selectedPiece === null) {
-
         selectedPiece = position;
-
         renderPuzzle();
 
     } else if (selectedPiece === position) {
-
         selectedPiece = null;
-
         renderPuzzle();
 
     } else {
-
         swapPieces(selectedPiece, position);
-
     }
-
 });
 
 
@@ -354,9 +299,7 @@ puzzleBoard.addEventListener("click", function (event) {
 // ==========================================
 
 function updateMoves() {
-
     moveCounter.textContent = `MOVES: ${moves}`;
-
 }
 
 
@@ -365,10 +308,7 @@ function updateMoves() {
 // ==========================================
 
 function celebrateCompletion() {
-
     puzzleBoard.classList.add("completed");
-
-    // Smooth photo reveal animation
 
     puzzleBoard.animate(
         [
@@ -394,24 +334,15 @@ function celebrateCompletion() {
         }
     );
 
-    // Individual piece sparkle reveal
-
     const allPieces =
         puzzleBoard.querySelectorAll(".puzzle-piece");
 
     allPieces.forEach((piece, index) => {
-
         piece.animate(
             [
-                {
-                    filter: "brightness(1)"
-                },
-                {
-                    filter: "brightness(1.8)"
-                },
-                {
-                    filter: "brightness(1)"
-                }
+                { filter: "brightness(1)" },
+                { filter: "brightness(1.8)" },
+                { filter: "brightness(1)" }
             ],
             {
                 duration: 900,
@@ -419,18 +350,13 @@ function celebrateCompletion() {
                 easing: "ease-in-out"
             }
         );
-
     });
-
-    // Update completion message
 
     puzzleMessage.textContent =
         "✨ A BEAUTIFUL MEMORY COMPLETED! ✨";
 
     puzzleMessage.style.fontSize = "17px";
-
     puzzleMessage.style.fontWeight = "bold";
-
     puzzleMessage.style.color = "#f5dfaa";
 
     puzzleMessage.animate(
@@ -450,8 +376,6 @@ function celebrateCompletion() {
         }
     );
 
-    // Show move information
-
     const moveMessage = document.createElement("p");
 
     moveMessage.id = "completionMoveMessage";
@@ -462,22 +386,19 @@ function celebrateCompletion() {
     moveMessage.style.color = "#e7c27e";
     moveMessage.style.textAlign = "center";
     moveMessage.style.marginTop = "12px";
+    moveMessage.style.lineHeight = "1.6";
 
     puzzleMessage.after(moveMessage);
 
-    // Add surprise button
-
     createSurpriseButton();
-
 }
 
 
 // ==========================================
-// 12. SURPRISE BUTTON
+// 12. RESPONSIVE SURPRISE BUTTON
 // ==========================================
 
 function createSurpriseButton() {
-
     if (document.getElementById("continueToSurprise")) {
         return;
     }
@@ -485,14 +406,20 @@ function createSurpriseButton() {
     const button = document.createElement("button");
 
     button.id = "continueToSurprise";
+    button.type = "button";
 
     button.textContent = "UNLOCK YOUR SURPRISE ✦";
 
     button.style.display = "block";
-    button.style.margin = "25px auto 10px";
-    button.style.padding = "15px 30px";
+    button.style.width = "fit-content";
+    button.style.maxWidth = "90%";
+    button.style.minHeight = "50px";
+    button.style.margin = "25px auto 20px";
+    button.style.padding = "15px 25px";
+
     button.style.background =
         "linear-gradient(135deg, #d8b46a, #f5dfaa)";
+
     button.style.color = "#24152e";
     button.style.border = "none";
     button.style.borderRadius = "30px";
@@ -500,28 +427,41 @@ function createSurpriseButton() {
     button.style.fontWeight = "bold";
     button.style.letterSpacing = "1px";
     button.style.cursor = "pointer";
+
     button.style.boxShadow =
         "0 0 25px rgba(216,180,106,0.3)";
 
-    button.addEventListener("click", function () {
+    button.style.position = "relative";
+    button.style.zIndex = "10";
+    button.style.visibility = "visible";
+    button.style.opacity = "1";
+    button.style.whiteSpace = "normal";
 
+    button.style.webkitTapHighlightColor = "transparent";
+
+    button.addEventListener("click", function () {
         button.disabled = true;
 
         button.textContent =
             "PREPARING YOUR SURPRISE... ✨";
 
         setTimeout(() => {
-
             window.location.href = "/surprise";
-
         }, 800);
-
     });
 
-    document
-        .querySelector(".puzzle-container")
-        .appendChild(button);
+    const container =
+        document.querySelector(".puzzle-container");
 
+    container.appendChild(button);
+
+    // Ensure the button is visible on mobile screens too.
+    requestAnimationFrame(() => {
+        button.scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+        });
+    });
 }
 
 
@@ -530,27 +470,21 @@ function createSurpriseButton() {
 // ==========================================
 
 function checkPuzzleComplete() {
-
     const completed = pieces.every(
         (value, index) => value === index
     );
 
     if (completed) {
-
         puzzleCompleted = true;
-
         selectedPiece = null;
 
         renderPuzzle();
-
         celebrateCompletion();
 
         console.log(
             "TIMELESS - DEEPIKA COMPLETED THE MEMORY PUZZLE!"
         );
-
     }
-
 }
 
 
@@ -559,9 +493,7 @@ function checkPuzzleComplete() {
 // ==========================================
 
 if (puzzleBoard) {
-
     loadPuzzle();
-
 }
 
 console.log(
