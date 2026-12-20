@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fun & Games | TIMELESS</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/games.css') }}">
+</head>
+
+<body>
+
+    <div class="background-glow"></div>
+    <div class="particles" id="particles"></div>
+
+    <header class="top-bar">
+
+        <a href="/world" class="back-button">← BACK</a>
+
+        <div class="logo">TIMELESS</div>
+
+        <div class="top-label">SPECIAL PLAY ZONE</div>
+
+    </header>
+
+
+    <main class="games-container">
+
+        <section class="hero-section">
+
+            <span class="small-heading">A LITTLE FUN NEVER HURTS</span>
+
+            <h1>FUN <span>&</span> GAMES</h1>
+
+            <div class="gold-line"></div>
+
+            <p>
+                Welcome, Deepu! Ready for some fun?
+                Choose a game and let the adventure begin.
+            </p>
+
+        </section>
+
+
+        <section class="games-grid">
+
+
+            <a href="/games/memory" class="game-card">
+
+                <div class="game-icon">🧠</div>
+
+                <span class="game-number">GAME 01</span>
+
+                <h2>Memory Match</h2>
+
+                <p>Find matching pairs and test your memory.</p>
+
+                <span class="play-button">PLAY NOW →</span>
+
+            </a>
+
+
+            <a href="/games/quiz" class="game-card">
+
+                <div class="game-icon">📸</div>
+
+                <span class="game-number">GAME 02</span>
+
+                <h2>Photo Quiz</h2>
+
+                <p>Look carefully and answer the questions.</p>
+
+                <span class="play-button">PLAY NOW →</span>
+
+            </a>
+
+
+            <a href="/games/guess" class="game-card">
+
+                <div class="game-icon">🕵️</div>
+
+                <span class="game-number">GAME 03</span>
+
+                <h2>Guess The Person</h2>
+
+                <p>Use the clues to discover who it is.</p>
+
+                <span class="play-button">PLAY NOW →</span>
+
+            </a>
+
+
+            <a href="/games/puzzle" class="game-card">
+
+                <div class="game-icon">🧩</div>
+
+                <span class="game-number">GAME 04</span>
+
+                <h2>Puzzle Challenge</h2>
+
+                <p>Challenge yourself with fun puzzles.</p>
+
+                <span class="play-button">PLAY NOW →</span>
+
+            </a>
+
+
+            <a href="/games/wheel" class="game-card">
+
+                <div class="game-icon">🎡</div>
+
+                <span class="game-number">GAME 05</span>
+
+                <h2>Spin The Wheel</h2>
+
+                <p>Spin and discover your random challenge.</p>
+
+                <span class="play-button">PLAY NOW →</span>
+
+            </a>
+
+
+            <a href="/games/hidden" class="game-card">
+
+                <div class="game-icon">🔍</div>
+
+                <span class="game-number">GAME 06</span>
+
+                <h2>Hidden Objects</h2>
+
+                <p>Find all the hidden objects in the scene.</p>
+
+                <span class="play-button">PLAY NOW →</span>
+
+            </a>
+
+
+            <a href="/games/scratch" class="game-card">
+
+                <div class="game-icon">🎁</div>
+
+                <span class="game-number">GAME 07</span>
+
+                <h2>Scratch Surprise</h2>
+
+                <p>Scratch the card and reveal your surprise.</p>
+
+                <span class="play-button">PLAY NOW →</span>
+
+            </a>
+
+
+        </section>
+
+
+        <footer>
+            MADE WITH CARE <span>✦</span> FOR DEEPIKA
+        </footer>
+
+    </main>
+
+
+    <script src="{{ url_for('static', filename='js/games.js') }}"></script>
+
+</body>
+</html>

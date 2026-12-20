@@ -1,0 +1,509 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --gold: #d9b56d;
+    --light-gold: #f4dca5;
+    --purple: #a47ad2;
+    --white: #fff8ff;
+    --muted: #c9b9d8;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 50% 35%, rgba(100, 51, 145, 0.23), transparent 45%),
+        linear-gradient(135deg, #090610, #170d26 55%, #08050e);
+    color: var(--white);
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+.particles {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.particle {
+    position: absolute;
+    bottom: -20px;
+    color: var(--gold);
+    opacity: 0;
+    animation: floatParticle linear infinite;
+}
+
+@keyframes floatParticle {
+    0% {
+        transform: translateY(0) rotate(0);
+        opacity: 0;
+    }
+    15% {
+        opacity: 0.7;
+    }
+    85% {
+        opacity: 0.5;
+    }
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.back-button {
+    position: relative;
+    z-index: 2;
+    display: inline-block;
+    margin: 28px 5%;
+    color: var(--light-gold);
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 2px;
+    transition: 0.3s ease;
+}
+
+.back-button:hover {
+    color: white;
+    transform: translateX(-5px);
+}
+
+.hidden-container {
+    position: relative;
+    z-index: 1;
+    width: min(1100px, 90%);
+    margin: auto;
+    padding: 20px 0 55px;
+    text-align: center;
+}
+
+.hero {
+    margin-bottom: 45px;
+    animation: fadeDown 1s ease both;
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+.hero h1 {
+    margin: 15px 0;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(42px, 7vw, 75px);
+    font-weight: 500;
+    letter-spacing: 4px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero p {
+    max-width: 590px;
+    margin: auto;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.intro-section {
+    max-width: 650px;
+    margin: 0 auto 50px;
+    padding: 28px 25px;
+    border-top: 1px solid rgba(217, 181, 109, 0.35);
+    border-bottom: 1px solid rgba(217, 181, 109, 0.35);
+}
+
+.intro-icon {
+    font-size: 38px;
+    margin-bottom: 13px;
+}
+
+.intro-section h2 {
+    color: var(--light-gold);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 29px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.intro-section p {
+    color: #c9b9d8;
+    font-size: 12px;
+    line-height: 2;
+}
+
+.envelope-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.envelope-card {
+    position: relative;
+    min-height: 220px;
+    padding: 25px 15px;
+    border: 1px solid rgba(217, 181, 109, 0.35);
+    border-radius: 15px;
+    background: linear-gradient(145deg, #29183b, #120b1e);
+    color: var(--white);
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    overflow: hidden;
+    transition: 0.35s ease;
+}
+
+.envelope-card::before {
+    content: "";
+    position: absolute;
+    inset: 8px;
+    border: 1px solid rgba(217, 181, 109, 0.12);
+    border-radius: 10px;
+    pointer-events: none;
+}
+
+.envelope-card:hover:not(.opened) {
+    transform: translateY(-8px);
+    border-color: var(--gold);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+}
+
+.envelope-number {
+    position: absolute;
+    top: 16px;
+    right: 18px;
+    color: rgba(217, 181, 109, 0.7);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.envelope-icon {
+    font-size: 43px;
+    transition: 0.3s ease;
+}
+
+.envelope-card:hover:not(.opened) .envelope-icon {
+    transform: scale(1.15) rotate(-5deg);
+}
+
+.envelope-label {
+    color: var(--light-gold);
+    font-size: 11px;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.envelope-action {
+    color: #ad9aba;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.envelope-card.opened {
+    opacity: 0.55;
+    border-color: rgba(217, 181, 109, 0.7);
+    background: linear-gradient(145deg, #39234b, #21122d);
+}
+
+.envelope-card.opened .envelope-action {
+    color: var(--gold);
+}
+
+.message-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: rgba(4, 2, 9, 0.82);
+    backdrop-filter: blur(9px);
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.35s ease;
+}
+
+.message-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.message-popup {
+    position: relative;
+    width: min(520px, 100%);
+    padding: 45px 35px 35px;
+    border: 1px solid rgba(217, 181, 109, 0.65);
+    border-radius: 18px;
+    background: linear-gradient(145deg, #2c1940, #100a1a);
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.55);
+    transform: translateY(25px) scale(0.95);
+    transition: 0.4s ease;
+}
+
+.message-overlay.active .message-popup {
+    transform: translateY(0) scale(1);
+}
+
+.close-button {
+    position: absolute;
+    top: 13px;
+    right: 17px;
+    border: none;
+    background: transparent;
+    color: var(--light-gold);
+    font-size: 29px;
+    cursor: pointer;
+}
+
+.popup-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.popup-label {
+    color: var(--gold);
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.message-popup h2 {
+    margin: 16px 0;
+    color: var(--light-gold);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 35px;
+    font-weight: 600;
+}
+
+.message-popup p {
+    color: #e0d3e9;
+    font-size: 13px;
+    line-height: 2;
+}
+
+.popup-number {
+    display: block;
+    margin-top: 22px;
+    color: #ad9aba;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.close-message-button {
+    margin-top: 27px;
+    padding: 13px 24px;
+    border: 1px solid var(--gold);
+    border-radius: 30px;
+    background: linear-gradient(120deg, #b58a47, #e5ca8d);
+    color: #1b1024;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.close-message-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(217, 181, 109, 0.25);
+}
+
+.progress-section {
+    max-width: 420px;
+    margin: 55px auto 30px;
+}
+
+.progress-section p {
+    color: var(--light-gold);
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.progress-track {
+    height: 6px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 0;
+    height: 100%;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #a47ad2, #e5ca8d);
+    transition: width 0.5s ease;
+}
+
+#progressText {
+    display: block;
+    margin-top: 12px;
+    color: #ad9aba;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.closing-message {
+    display: none;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 35px 25px;
+    border: 1px solid rgba(217, 181, 109, 0.4);
+    border-radius: 16px;
+    background: rgba(35, 20, 51, 0.7);
+    animation: fadeDown 0.7s ease;
+}
+
+.closing-message.show {
+    display: block;
+}
+
+.closing-message > div {
+    font-size: 43px;
+    margin-bottom: 15px;
+}
+
+.closing-message h2 {
+    color: var(--light-gold);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 35px;
+}
+
+.closing-message p {
+    margin-top: 12px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 2;
+}
+
+.closing-message button {
+    margin-top: 22px;
+    padding: 12px 24px;
+    border: 1px solid var(--gold);
+    border-radius: 25px;
+    background: transparent;
+    color: var(--light-gold);
+    font-size: 10px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.closing-message button:hover {
+    background: var(--gold);
+    color: #1b1024;
+}
+
+footer {
+    margin-top: 55px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(217, 181, 109, 0.15);
+}
+
+footer p {
+    color: #d5c5e2;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 21px;
+}
+
+footer span {
+    display: block;
+    margin-top: 13px;
+    color: #9b83ae;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 750px) {
+    .envelope-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .envelope-card {
+        min-height: 195px;
+    }
+}
+
+@media (max-width: 480px) {
+    .back-button {
+        font-size: 9px;
+    }
+
+    .hero h1 {
+        letter-spacing: 2px;
+    }
+
+    .hero p {
+        font-size: 11px;
+    }
+
+    .intro-section {
+        padding: 25px 10px;
+    }
+
+    .intro-section h2 {
+        font-size: 25px;
+    }
+
+    .envelope-grid {
+        gap: 11px;
+    }
+
+    .envelope-card {
+        min-height: 175px;
+        padding: 20px 8px;
+    }
+
+    .envelope-icon {
+        font-size: 35px;
+    }
+
+    .envelope-label {
+        font-size: 9px;
+    }
+
+    .envelope-action {
+        font-size: 8px;
+    }
+
+    .message-popup {
+        padding: 40px 22px 28px;
+    }
+
+    .message-popup h2 {
+        font-size: 29px;
+    }
+
+    .message-popup p {
+        font-size: 12px;
+    }
+
+    footer p {
+        font-size: 18px;
+    }
+}

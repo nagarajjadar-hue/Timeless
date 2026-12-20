@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timeless Journey | TIMELESS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/cinematic_timeline.css') }}">
+</head>
+
+<body>
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <div class="particles" id="particles"></div>
+
+    <header class="top-bar">
+        <a href="/cinematic" class="back-button">
+            <span>←</span> BACK TO CINEMATIC
+        </a>
+
+        <div class="top-brand">TIMELESS</div>
+    </header>
+
+    <main>
+
+        <section class="hero-section">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">A JOURNEY THROUGH BEAUTIFUL MEMORIES</p>
+
+                <h1>
+                    TIMELESS
+                    <span>JOURNEY</span>
+                </h1>
+
+                <div class="gold-divider"></div>
+
+                <p class="hero-description">
+                    Every picture holds a moment.<br>
+                    Every moment holds a memory.<br>
+                    And every memory deserves to be remembered.
+                </p>
+
+                <button class="begin-button" id="beginJourney">
+                    BEGIN THE JOURNEY <span>→</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <section class="journey-section" id="journeySection">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">A COLLECTION OF MOMENTS</p>
+
+                <h2>THE MEMORY <span>TRAIL</span></h2>
+
+                <p class="section-description">
+                    Take a little walk through these timeless moments, Deepu.
+                </p>
+
+            </div>
+
+
+            <div class="journey-progress">
+                <div class="progress-track">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+
+                <p id="journeyCounter">0 / 0 MEMORIES EXPLORED</p>
+            </div>
+
+
+            <div class="timeline-container">
+
+                <div class="timeline-line"></div>
+
+                <div class="timeline-list" id="timelineList">
+
+                    <div class="timeline-empty">
+                        <div class="empty-icon">✧</div>
+
+                        <h3>Your Journey Awaits</h3>
+
+                        <p>
+                            Your beautiful memories will appear here
+                            once photos are added.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="journey-controls">
+
+                <button class="journey-control" id="previousMemory" disabled>
+                    ← PREVIOUS
+                </button>
+
+                <button class="journey-control primary-control" id="nextMemory" disabled>
+                    NEXT MEMORY →
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <section class="ending-section" id="endingSection">
+
+            <div class="ending-symbol">✦</div>
+
+            <p class="eyebrow">THE JOURNEY NEVER ENDS</p>
+
+            <h2>
+                SOME MOMENTS<br>
+                <span>LAST FOREVER.</span>
+            </h2>
+
+            <p>
+                The best memories are not just pictures.
+                They are little pieces of happiness we carry with us.
+            </p>
+
+            <a href="/cinematic" class="home-button">
+                RETURN TO CINEMATIC WORLD
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>TIMELESS · MADE OF MEMORIES</p>
+    </footer>
+
+
+    <script src="{{ url_for('static', filename='js/cinematic_timeline.js') }}"></script>
+
+</body>
+</html>

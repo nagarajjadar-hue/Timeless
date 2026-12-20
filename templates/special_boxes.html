@@ -1,0 +1,159 @@
+\<!DOCTYPE html>
+
+\<html lang="en"> \<head>     \<meta charset="UTF-8">     \<meta name="viewport" content="width=device-width, initial-scale=1.0">     \<title>A Box Full of Surprises | TIMELESS\</title>
+
+```
+<link rel="stylesheet" href="{{ url_for('static', filename='css/special_boxes.css') }}">
+```
+
+\</head>
+\<body>
+
+```
+<div class="particles" id="particles"></div>
+
+<header class="top-bar">
+    <a href="{{ url_for('special') }}" class="back-button">← BACK TO SPECIAL CORNER</a>
+    <span class="brand">TIMELESS ✦</span>
+</header>
+
+<main class="main-container">
+
+    <section class="hero">
+        <div class="hero-icon">🎁</div>
+
+        <p class="eyebrow">A LITTLE CHAOS, A LOT OF LAUGHTER</p>
+
+        <h1>A BOX FULL OF <span>SURPRISES</span></h1>
+
+        <p class="hero-description">
+            Hey Deepu! Six mystery boxes are waiting for you.
+            Open them one by one and discover what madness is inside!
+        </p>
+
+        <div class="funny-warning">
+            ⚠️ WARNING: Excessive laughing may cause stomach pain! 🤣
+        </div>
+
+        <div class="progress-container">
+            <div class="progress-label">
+                <span>BOXES DISCOVERED</span>
+                <span id="progressText">0 / 6</span>
+            </div>
+
+            <div class="progress-track">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="boxes-section">
+
+        <div class="section-heading">
+            <span>✦</span>
+            <h2>CHOOSE YOUR MYSTERY BOX</h2>
+            <span>✦</span>
+        </div>
+
+        <p class="section-subtitle">
+            No cheating, Deepu! You have to open all six. 😜
+        </p>
+
+        <div class="boxes-grid">
+
+            <button class="surprise-box" data-index="0">
+                <span class="box-number">01</span>
+                <span class="box-emoji">😂</span>
+                <span class="box-title">LAUGH ATTACK</span>
+                <span class="box-caption">Something ridiculous awaits!</span>
+                <span class="box-action">OPEN BOX ✦</span>
+            </button>
+
+            <button class="surprise-box" data-index="1">
+                <span class="box-number">02</span>
+                <span class="box-emoji">🤪</span>
+                <span class="box-title">CRAZY CHALLENGE</span>
+                <span class="box-caption">Ready for some madness?</span>
+                <span class="box-action">OPEN BOX ✦</span>
+            </button>
+
+            <button class="surprise-box" data-index="2">
+                <span class="box-number">03</span>
+                <span class="box-emoji">🏆</span>
+                <span class="box-title">DEEPU AWARDS</span>
+                <span class="box-caption">An award nobody asked for!</span>
+                <span class="box-action">OPEN BOX ✦</span>
+            </button>
+
+            <button class="surprise-box" data-index="3">
+                <span class="box-number">04</span>
+                <span class="box-emoji">🐒</span>
+                <span class="box-title">SECRET IDENTITY</span>
+                <span class="box-caption">Who are you really?</span>
+                <span class="box-action">OPEN BOX ✦</span>
+            </button>
+
+            <button class="surprise-box" data-index="4">
+                <span class="box-number">05</span>
+                <span class="box-emoji">🚨</span>
+                <span class="box-title">WARNING BOX</span>
+                <span class="box-caption">Open at your own risk!</span>
+                <span class="box-action">OPEN BOX ✦</span>
+            </button>
+
+            <button class="surprise-box final-box" data-index="5">
+                <span class="box-number">06</span>
+                <span class="box-emoji">👑</span>
+                <span class="box-title">ULTIMATE SURPRISE</span>
+                <span class="box-caption">The final madness!</span>
+                <span class="box-action">OPEN BOX ✦</span>
+            </button>
+
+        </div>
+
+    </section>
+
+    <section class="closing-message" id="closingMessage">
+        <div class="closing-icon">🎉</div>
+        <h2>MISSION ACCOMPLISHED, DEEPU!</h2>
+        <p>
+            All six boxes unlocked! Your official certificate of
+            unlimited silliness is ready. 😂
+        </p>
+        <div class="closing-badge">CERTIFIED FUN QUEEN 👑</div>
+        <button id="replayButton" class="replay-button">
+            OPEN THE BOXES AGAIN ↻
+        </button>
+    </section>
+
+</main>
+
+<div class="message-overlay" id="messageOverlay">
+    <div class="message-popup">
+
+        <button class="close-popup" id="closeButton">×</button>
+
+        <div class="popup-confetti" id="popupIcon">😂</div>
+
+        <p class="popup-label">A SPECIAL SURPRISE FOR DEEPU</p>
+
+        <h2 id="popupTitle">SURPRISE!</h2>
+
+        <div class="popup-divider">✦ ✦ ✦</div>
+
+        <p class="popup-message" id="popupText"></p>
+
+        <div class="popup-number" id="popupNumber">BOX 01 OF 06</div>
+
+        <button class="popup-close-button" id="closeMessageButton">
+            HAHAHA! GOT IT 😂
+        </button>
+
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='js/special_boxes.js') }}"></script>
+```
+
+\</body>
+\</html>

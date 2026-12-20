@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Special Corner | TIMELESS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/special.css') }}">
+</head>
+
+<body>
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <div class="particles" id="particles"></div>
+
+    <header class="top-bar">
+
+        <a href="/world" class="back-button">
+            <span>←</span> BACK TO LITTLE WORLD
+        </a>
+
+        <div class="brand">TIMELESS</div>
+
+    </header>
+
+
+    <main>
+
+        <section class="hero-section">
+
+            <div class="hero-content">
+
+                <div class="hero-symbol">✦</div>
+
+                <p class="eyebrow">A LITTLE PLACE MADE WITH CARE</p>
+
+                <h1>
+                    SPECIAL
+                    <span>CORNER</span>
+                </h1>
+
+                <div class="gold-divider"></div>
+
+                <p class="hero-description">
+                    Not every special person needs a grand reason.<br>
+                    Sometimes, their presence itself makes things beautiful.
+                </p>
+
+                <div class="hero-name">
+                    THIS LITTLE CORNER IS FOR YOU, DEEPU.
+                </div>
+
+                <button class="explore-button" id="exploreButton">
+                    EXPLORE YOUR CORNER <span>→</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <section class="experiences-section" id="experiences">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">MADE ESPECIALLY FOR YOU</p>
+
+                <h2>A COLLECTION OF <span>SPECIAL MOMENTS</span></h2>
+
+                <p>
+                    Seven little experiences, each carrying a different
+                    reason to smile.
+                </p>
+
+            </div>
+
+
+            <div class="experience-grid">
+
+                <a href="/special/note" class="experience-card">
+
+                    <div class="card-number">01</div>
+                    <div class="card-icon">💌</div>
+
+                    <h3>A SPECIAL<br>BIRTHDAY NOTE</h3>
+
+                    <p>
+                        A thoughtful birthday message created
+                        especially for you.
+                    </p>
+
+                    <span class="card-link">OPEN MESSAGE →</span>
+
+                </a>
+
+
+                <a href="/special/qualities" class="experience-card">
+
+                    <div class="card-number">02</div>
+                    <div class="card-icon">✨</div>
+
+                    <h3>10 THINGS THAT<br>MAKE YOU SPECIAL</h3>
+
+                    <p>
+                        Little qualities that make you
+                        wonderfully unique.
+                    </p>
+
+                    <span class="card-link">DISCOVER MORE →</span>
+
+                </a>
+
+
+                <a href="/special/appreciation" class="experience-card">
+
+                    <div class="card-number">03</div>
+                    <div class="card-icon">🌷</div>
+
+                    <h3>FRIENDSHIP<br>APPRECIATION</h3>
+
+                    <p>
+                        A small reminder of how valuable
+                        a genuine friendship can be.
+                    </p>
+
+                    <span class="card-link">EXPLORE →</span>
+
+                </a>
+
+
+                <a href="/special/wishes" class="experience-card">
+
+                    <div class="card-number">04</div>
+                    <div class="card-icon">🎂</div>
+
+                    <h3>BIRTHDAY<br>WISHES GALLERY</h3>
+
+                    <p>
+                        A collection of warm wishes
+                        and beautiful thoughts.
+                    </p>
+
+                    <span class="card-link">VIEW WISHES →</span>
+
+                </a>
+
+
+                <a href="/special/happiness" class="experience-card">
+
+                    <div class="card-number">05</div>
+                    <div class="card-icon">☀️</div>
+
+                    <h3>RANDOM<br>HAPPINESS MESSAGES</h3>
+
+                    <p>
+                        Tap whenever you need a little
+                        happiness or encouragement.
+                    </p>
+
+                    <span class="card-link">FIND HAPPINESS →</span>
+
+                </a>
+
+
+                <a href="/special/hidden" class="experience-card">
+
+                    <div class="card-number">06</div>
+                    <div class="card-icon">🔐</div>
+
+                    <h3>HIDDEN FRIENDSHIP<br>MESSAGES</h3>
+
+                    <p>
+                        Little hidden messages waiting
+                        to be discovered.
+                    </p>
+
+                    <span class="card-link">UNLOCK MESSAGES →</span>
+
+                </a>
+
+
+                <a href="/special/boxes" class="experience-card featured-card">
+
+                    <div class="card-number">07</div>
+                    <div class="card-icon">🎁</div>
+
+                    <h3>A BOX FULL<br>OF SURPRISES</h3>
+
+                    <p>
+                        Open the boxes one by one
+                        and discover something special.
+                    </p>
+
+                    <span class="card-link">OPEN YOUR SURPRISE →</span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <section class="closing-section">
+
+            <div class="closing-symbol">✧</div>
+
+            <p class="eyebrow">A LITTLE REMINDER</p>
+
+            <h2>
+                YOU DESERVE<br>
+                <span>ALL THE HAPPINESS.</span>
+            </h2>
+
+            <p>
+                Keep smiling, keep growing, and never forget
+                how much goodness you bring into the lives around you.
+            </p>
+
+            <a href="/world" class="return-button">
+                RETURN TO YOUR LITTLE WORLD
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>TIMELESS · A CORNER FULL OF CARE</p>
+    </footer>
+
+
+    <script src="{{ url_for('static', filename='js/special.js') }}"></script>
+
+</body>
+</html>

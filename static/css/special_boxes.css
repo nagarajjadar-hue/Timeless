@@ -1,0 +1,582 @@
+/* ==========================================
+   TIMELESS - A BOX FULL OF SURPRISES
+   ROYAL FUN DESIGN
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --purple: #8b5cf6;
+    --gold: #e8bd75;
+    --rose: #d99aaf;
+    --dark: #090611;
+    --light: #f8efff;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    color: var(--light);
+    background:
+        radial-gradient(circle at 15% 15%, #30164d 0, transparent 35%),
+        radial-gradient(circle at 85% 75%, #28132f 0, transparent 35%),
+        var(--dark);
+    overflow-x: hidden;
+}
+
+button {
+    font: inherit;
+}
+
+.particles {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.particle {
+    position: absolute;
+    bottom: -20px;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--gold);
+    opacity: 0.5;
+    animation: floatParticle linear infinite;
+}
+
+@keyframes floatParticle {
+    to {
+        transform: translateY(-110vh) translateX(40px);
+        opacity: 0;
+    }
+}
+
+/* HEADER */
+
+.top-bar {
+    width: 100%;
+    padding: 22px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    z-index: 2;
+}
+
+.back-button {
+    color: var(--gold);
+    text-decoration: none;
+    font-size: 0.75rem;
+    letter-spacing: 1.5px;
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    color: white;
+    transform: translateX(-4px);
+}
+
+.brand {
+    color: var(--gold);
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+/* MAIN */
+
+.main-container {
+    width: min(1150px, 90%);
+    margin: auto;
+    position: relative;
+    z-index: 1;
+}
+
+/* HERO */
+
+.hero {
+    text-align: center;
+    padding: 65px 15px 55px;
+}
+
+.hero-icon {
+    font-size: 4rem;
+    display: inline-block;
+    animation: giftBounce 2s ease-in-out infinite;
+    filter: drop-shadow(0 0 20px #e8bd7566);
+}
+
+@keyframes giftBounce {
+    0%, 100% {
+        transform: translateY(0) rotate(-5deg);
+    }
+    50% {
+        transform: translateY(-13px) rotate(5deg);
+    }
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 0.75rem;
+    letter-spacing: 4px;
+    margin-top: 20px;
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-size: clamp(2rem, 5vw, 4rem);
+    letter-spacing: 3px;
+    margin: 18px 0;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    color: var(--gold);
+    display: block;
+    text-shadow: 0 0 25px #e8bd7540;
+}
+
+.hero-description {
+    max-width: 620px;
+    margin: 0 auto;
+    color: #c8bdd7;
+    line-height: 1.8;
+    font-size: 1rem;
+}
+
+.funny-warning {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 22px;
+    border: 1px solid #e8bd7555;
+    border-radius: 30px;
+    color: #ffe1a6;
+    background: #e8bd7510;
+    font-size: 0.85rem;
+    animation: warningPulse 2.5s infinite;
+}
+
+@keyframes warningPulse {
+    50% {
+        box-shadow: 0 0 22px #e8bd7533;
+    }
+}
+
+/* PROGRESS */
+
+.progress-container {
+    max-width: 420px;
+    margin: 40px auto 0;
+}
+
+.progress-label {
+    display: flex;
+    justify-content: space-between;
+    color: #d9c9e9;
+    font-size: 0.75rem;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.progress-track {
+    width: 100%;
+    height: 8px;
+    background: #ffffff16;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, var(--purple), var(--gold));
+    border-radius: 20px;
+    transition: width 0.5s ease;
+}
+
+/* BOX SECTION */
+
+.boxes-section {
+    padding: 20px 0 75px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    color: var(--gold);
+    text-align: center;
+}
+
+.section-heading h2 {
+    font-size: clamp(1rem, 3vw, 1.6rem);
+    letter-spacing: 2px;
+}
+
+.section-heading span {
+    font-size: 1.2rem;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #b9a9cb;
+    margin: 15px 0 38px;
+    font-size: 0.9rem;
+}
+
+/* BOX GRID */
+
+.boxes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.surprise-box {
+    position: relative;
+    min-height: 270px;
+    padding: 30px 18px;
+    border: 1px solid #b68bcb45;
+    border-radius: 20px;
+    background: linear-gradient(145deg, #21132f, #100b1b);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    overflow: hidden;
+    transition: transform 0.35s, border-color 0.35s, box-shadow 0.35s;
+}
+
+.surprise-box::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, transparent, #e8bd7515, transparent);
+    transform: translateX(-100%);
+    transition: transform 0.7s;
+}
+
+.surprise-box:hover::before {
+    transform: translateX(100%);
+}
+
+.surprise-box:hover {
+    transform: translateY(-10px);
+    border-color: var(--gold);
+    box-shadow: 0 15px 40px #00000066, 0 0 25px #e8bd7520;
+}
+
+.box-number {
+    position: absolute;
+    top: 16px;
+    left: 18px;
+    color: #bda5d3;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+}
+
+.box-emoji {
+    font-size: 3.6rem;
+    margin-bottom: 18px;
+    transition: transform 0.4s;
+}
+
+.surprise-box:hover .box-emoji {
+    transform: scale(1.2) rotate(-10deg);
+}
+
+.box-title {
+    color: var(--gold);
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    font-size: 1rem;
+}
+
+.box-caption {
+    color: #bcaecb;
+    font-size: 0.8rem;
+    margin-top: 10px;
+}
+
+.box-action {
+    margin-top: 22px;
+    padding: 9px 18px;
+    border: 1px solid #e8bd7577;
+    border-radius: 30px;
+    color: var(--gold);
+    font-size: 0.7rem;
+    letter-spacing: 1.5px;
+    transition: 0.3s;
+}
+
+.surprise-box:hover .box-action {
+    color: #170e20;
+    background: var(--gold);
+}
+
+.surprise-box.opened {
+    border-color: #e8bd75;
+    background: linear-gradient(145deg, #392448, #171020);
+}
+
+.surprise-box.opened .box-action {
+    background: #e8bd75;
+    color: #160d20;
+}
+
+.surprise-box.opened .box-emoji {
+    filter: drop-shadow(0 0 15px #e8bd7588);
+}
+
+.final-box {
+    border-color: #e8bd7588;
+}
+
+/* CLOSING */
+
+.closing-message {
+    display: none;
+    text-align: center;
+    padding: 55px 25px;
+    margin: 0 auto 80px;
+    max-width: 700px;
+    border: 1px solid #e8bd7577;
+    border-radius: 25px;
+    background: linear-gradient(145deg, #281936, #100b1b);
+    animation: closingAppear 0.8s ease;
+}
+
+.closing-message.show {
+    display: block;
+}
+
+@keyframes closingAppear {
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.closing-icon {
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+
+.closing-message h2 {
+    color: var(--gold);
+    font-size: clamp(1.3rem, 4vw, 2rem);
+    margin-bottom: 15px;
+}
+
+.closing-message p {
+    color: #d1c2df;
+    line-height: 1.8;
+}
+
+.closing-badge {
+    display: inline-block;
+    margin: 25px 0;
+    padding: 12px 22px;
+    border: 1px solid var(--gold);
+    border-radius: 30px;
+    color: var(--gold);
+    letter-spacing: 1.5px;
+    font-weight: 700;
+}
+
+.replay-button,
+.popup-close-button {
+    border: none;
+    border-radius: 30px;
+    padding: 13px 25px;
+    background: linear-gradient(135deg, #e8bd75, #d99aaf);
+    color: #170d20;
+    font-weight: 800;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.replay-button:hover,
+.popup-close-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px #e8bd7544;
+}
+
+/* POPUP */
+
+.message-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: #05030bd9;
+    backdrop-filter: blur(10px);
+}
+
+.message-overlay.show {
+    display: flex;
+    animation: overlayAppear 0.3s ease;
+}
+
+@keyframes overlayAppear {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.message-popup {
+    position: relative;
+    width: min(520px, 100%);
+    padding: 45px 30px 35px;
+    text-align: center;
+    border: 1px solid #e8bd7588;
+    border-radius: 25px;
+    background: linear-gradient(145deg, #2b1939, #100b1b);
+    box-shadow: 0 20px 80px #00000099;
+    animation: popupAppear 0.45s cubic-bezier(.2, .8, .2, 1);
+}
+
+@keyframes popupAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.75) rotate(-4deg);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) rotate(0);
+    }
+}
+
+.close-popup {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+    border: none;
+    background: none;
+    color: var(--gold);
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+.popup-confetti {
+    font-size: 4rem;
+    margin-bottom: 18px;
+    animation: giftBounce 1.5s infinite;
+}
+
+.popup-label {
+    color: var(--gold);
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+}
+
+.message-popup h2 {
+    color: white;
+    font-size: clamp(1.5rem, 5vw, 2.2rem);
+    margin-top: 12px;
+    letter-spacing: 2px;
+}
+
+.popup-divider {
+    color: var(--gold);
+    letter-spacing: 10px;
+    margin: 20px 0;
+}
+
+.popup-message {
+    color: #e5d8ef;
+    font-size: 1rem;
+    line-height: 1.9;
+    white-space: pre-line;
+}
+
+.popup-number {
+    color: #bba8cd;
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    margin: 25px 0;
+}
+
+.popup-close-button {
+    width: 100%;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+    .boxes-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .top-bar {
+        padding: 18px 5%;
+    }
+
+    .back-button {
+        font-size: 0.62rem;
+        letter-spacing: 0.5px;
+    }
+
+    .brand {
+        font-size: 0.8rem;
+        letter-spacing: 2px;
+    }
+
+    .hero {
+        padding-top: 45px;
+    }
+
+    .hero-icon {
+        font-size: 3.3rem;
+    }
+
+    .eyebrow {
+        font-size: 0.65rem;
+        letter-spacing: 2px;
+    }
+
+    .hero-description {
+        font-size: 0.9rem;
+    }
+
+    .funny-warning {
+        font-size: 0.72rem;
+        line-height: 1.6;
+    }
+
+    .boxes-grid {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .surprise-box {
+        min-height: 235px;
+    }
+
+    .message-popup {
+        padding: 42px 22px 28px;
+    }
+
+    .popup-message {
+        font-size: 0.9rem;
+    }
+}

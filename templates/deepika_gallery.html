@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TIMELESS | Deepika's 3D Gallery</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/deepika_gallery.css') }}">
+</head>
+
+<body>
+
+    <div class="background-glow"></div>
+    <div id="particles"></div>
+
+    <!-- Navigation -->
+    <nav class="top-navigation">
+        <a href="/deepika" class="back-button">← BACK TO DEEPIKA'S WORLD</a>
+
+        <div class="nav-logo">TIMELESS</div>
+
+        <a href="/world" class="home-button">HOME</a>
+    </nav>
+
+    <!-- Gallery Introduction -->
+    <header class="gallery-hero">
+
+        <div class="hero-decoration">✦ &nbsp; ✧ &nbsp; ✦</div>
+
+        <div class="small-label">A COLLECTION OF BEAUTIFUL MOMENTS</div>
+
+        <h1>DEEPIKA'S <span>GALLERY</span></h1>
+
+        <div class="gold-line"></div>
+
+        <p class="gallery-description">
+            Every picture has a story.
+            Every moment has a memory.
+            And every memory deserves a special place.
+        </p>
+
+        <div class="gallery-subtitle">
+            A LITTLE COLLECTION OF YOUR BEAUTIFUL MOMENTS, DEEPU.
+        </div>
+
+    </header>
+
+    <!-- Gallery -->
+    <main class="gallery-container">
+
+        <div class="gallery-heading">
+            <span>✧</span>
+            <h2>YOUR PRECIOUS MOMENTS</h2>
+            <span>✧</span>
+        </div>
+
+        <p class="gallery-instruction">
+            Move your cursor over the photographs and explore.
+            Click any photograph to view it closely.
+        </p>
+
+        <div id="photoGallery" class="photo-gallery">
+
+            <!-- Photos will load automatically here -->
+
+        </div>
+
+        <!-- Empty Gallery Message -->
+        <div id="emptyGallery" class="empty-gallery" hidden>
+
+            <div class="empty-icon">✧</div>
+
+            <h3>YOUR MEMORIES WILL LIVE HERE</h3>
+
+            <p>
+                This little gallery is waiting for your photographs,
+                Deepu. Beautiful moments will soon fill this space.
+            </p>
+
+            <div class="empty-decoration">✦ &nbsp; ✧ &nbsp; ✦</div>
+
+        </div>
+
+    </main>
+
+    <!-- Full Screen Photo Viewer -->
+    <div id="photoViewer" class="photo-viewer">
+
+        <button id="closeViewer" class="close-viewer"
+                aria-label="Close photo viewer">✕</button>
+
+        <button id="previousPhoto" class="viewer-navigation previous"
+                aria-label="Previous photo">❮</button>
+
+        <div class="viewer-content">
+            <img id="viewerImage" src="" alt="Deepika's memory">
+            <p id="viewerCaption">A BEAUTIFUL MEMORY</p>
+        </div>
+
+        <button id="nextPhoto" class="viewer-navigation next"
+                aria-label="Next photo">❯</button>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="gallery-footer">
+        <div class="footer-line"></div>
+
+        <p>TIMELESS</p>
+
+        <span>
+            SOME MOMENTS DESERVE TO BE REMEMBERED FOREVER.
+        </span>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/deepika_gallery.js') }}"></script>
+
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TIMELESS | Magical Photo Wall</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/deepika_wall.css') }}">
+
+</head>
+
+<body>
+
+<div class="background-glow glow-one"></div>
+<div class="background-glow glow-two"></div>
+
+<div id="particles"></div>
+
+<!-- NAVIGATION -->
+
+<nav class="wall-nav">
+
+    <a href="/deepika" class="nav-back">
+        ← BACK TO DEEPIKA'S WORLD
+    </a>
+
+    <div class="nav-logo">TIMELESS</div>
+
+    <a href="/" class="nav-home">HOME</a>
+
+</nav>
+
+
+<!-- HERO SECTION -->
+
+<header class="wall-hero">
+
+    <div class="hero-decoration">✦ ✧ ✦</div>
+
+    <p class="hero-label">A COLLECTION OF BEAUTIFUL MOMENTS</p>
+
+    <h1>MAGICAL <span>PHOTO WALL</span></h1>
+
+    <div class="gold-divider"></div>
+
+    <p class="hero-message">
+        Every picture holds a little story, Deepu.
+        <br>
+        Every moment deserves a special place.
+    </p>
+
+</header>
+
+
+<!-- PHOTO WALL -->
+
+<main class="wall-container">
+
+    <div class="wall-heading">
+
+        <span>✧</span>
+
+        <h2>YOUR BEAUTIFUL MEMORIES</h2>
+
+        <span>✧</span>
+
+    </div>
+
+    <p class="wall-subtitle">
+        A little gallery of moments that make you smile.
+    </p>
+
+
+    <section class="photo-wall" id="photoWall">
+
+        <div class="wall-loading" id="wallLoading">
+            <div class="loading-orbit"></div>
+            <p>GATHERING YOUR MEMORIES...</p>
+        </div>
+
+        <div class="wall-empty" id="wallEmpty" hidden>
+
+            <div class="empty-icon">✧</div>
+
+            <h3>YOUR WALL IS WAITING</h3>
+
+            <p>
+                Beautiful memories will appear here.
+                <br>
+                Your special photo collection is waiting to begin.
+            </p>
+
+            <span>MADE ESPECIALLY FOR DEEPIKA</span>
+
+        </div>
+
+    </section>
+
+
+    <div class="wall-footer-message">
+
+        <div class="footer-stars">✦ &nbsp; ✧ &nbsp; ✦</div>
+
+        <p>
+            Some moments become memories.
+            <br>
+            Some memories become timeless.
+        </p>
+
+    </div>
+
+</main>
+
+
+<!-- FULLSCREEN PHOTO VIEWER -->
+
+<div class="photo-viewer" id="photoViewer" hidden>
+
+    <button class="viewer-close" id="closeViewer">
+        ✕
+    </button>
+
+    <button class="viewer-prev" id="viewerPrev">
+        ❮
+    </button>
+
+    <div class="viewer-content">
+
+        <img src="" alt="Deepika's Memory" id="viewerImage">
+
+        <p id="viewerCaption"></p>
+
+    </div>
+
+    <button class="viewer-next" id="viewerNext">
+        ❯
+    </button>
+
+    <div class="viewer-counter" id="viewerCounter"></div>
+
+</div>
+
+
+<!-- FOOTER -->
+
+<footer class="wall-footer">
+    <p>TIMELESS <span>✦</span> MADE WITH CARE FOR DEEPIKA</p>
+</footer>
+
+
+<script src="{{ url_for('static', filename='js/deepika_wall.js') }}"></script>
+
+</body>
+</html>

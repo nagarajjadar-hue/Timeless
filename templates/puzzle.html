@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TIMELESS | A Puzzle For Deepika</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/puzzle.css') }}">
+</head>
+
+<body>
+
+    <div class="background-glow"></div>
+
+    <main class="puzzle-container">
+
+        <div class="small-label">
+            A LITTLE CHALLENGE FOR YOU
+        </div>
+
+        <h1 class="title">TIMELESS</h1>
+
+        <div class="gold-line"></div>
+
+        <h2 class="puzzle-heading">
+            A MEMORY IN PIECES
+        </h2>
+
+        <p class="puzzle-message">
+            Deepu, some beautiful memories are worth putting
+            together. Complete this little puzzle to unlock
+            something special.
+        </p>
+
+        <section class="puzzle-section">
+
+            <div class="puzzle-info">
+                <span>✦ 3 × 3 MEMORY PUZZLE ✦</span>
+            </div>
+
+            <div id="puzzleBoard" class="puzzle-board">
+                <!-- Puzzle pieces will appear here automatically -->
+            </div>
+
+            <div class="puzzle-status">
+
+                <p id="puzzleMessage">
+                    Arrange the pieces to complete the memory.
+                </p>
+
+                <p id="moveCounter">
+                    MOVES: 0
+                </p>
+
+            </div>
+
+        </section>
+
+        <p class="bottom-message">
+            One memory. Nine pieces. A thousand feelings. ❤️
+        </p>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='js/puzzle.js') }}"></script>
+
+</body>
+</html>

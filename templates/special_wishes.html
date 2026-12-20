@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Birthday Wishes | TIMELESS</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/special_wishes.css') }}">
+</head>
+
+<body>
+
+    <div class="background-glow"></div>
+    <div class="particles" id="particles"></div>
+
+    <header class="page-header">
+        <a href="/special" class="back-button">← SPECIAL CORNER</a>
+        <span class="header-title">TIMELESS ✦</span>
+    </header>
+
+
+    <main class="wishes-container">
+
+        <section class="hero-section">
+
+            <div class="hero-icon">🎂</div>
+
+            <p class="eyebrow">A COLLECTION OF GOOD WISHES</p>
+
+            <h1>BIRTHDAY<br><span>WISHES</span></h1>
+
+            <p class="hero-description">
+                A birthday is a beautiful reminder of new beginnings,
+                fresh dreams and countless possibilities.
+                Here are a few wishes made especially for you, Deepika.
+            </p>
+
+            <button class="start-button" id="startButton">
+                OPEN YOUR WISHES ✦
+            </button>
+
+        </section>
+
+
+        <section class="wishes-section" id="wishesSection">
+
+            <div class="section-heading">
+                <span>✦ LITTLE WISHES, BIG SMILES ✦</span>
+                <h2>A WISH FOR EVERY MOMENT</h2>
+                <p>Explore each birthday wish one by one.</p>
+            </div>
+
+
+            <div class="wish-display">
+
+                <div class="wish-decoration">✧</div>
+
+                <span class="wish-number" id="wishNumber">WISH 01 / 10</span>
+
+                <div class="wish-icon" id="wishIcon">🌷</div>
+
+                <h2 id="wishTitle">A BEAUTIFUL BEGINNING</h2>
+
+                <p id="wishText">
+                    May this new chapter bring you happiness,
+                    confidence and wonderful opportunities.
+                </p>
+
+                <div class="wish-decoration bottom-decoration">✧</div>
+
+            </div>
+
+
+            <div class="wish-controls">
+
+                <button class="control-button" id="previousButton" disabled>
+                    ← PREVIOUS
+                </button>
+
+                <div class="wish-dots" id="wishDots"></div>
+
+                <button class="control-button" id="nextButton">
+                    NEXT WISH →
+                </button>
+
+            </div>
+
+
+            <div class="wish-progress">
+                <div class="progress-track">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <span id="progressText">1 OF 10 WISHES</span>
+            </div>
+
+
+            <div class="closing-message" id="closingMessage">
+
+                <div class="closing-icon">👑</div>
+
+                <p class="closing-eyebrow">ONE LAST WISH</p>
+
+                <h2>HAPPY BIRTHDAY, DEEPU!</h2>
+
+                <p>
+                    May your days be filled with genuine happiness,
+                    your dreams find their way into reality,
+                    and your journey be full of beautiful surprises.
+
+                    <br><br>
+
+                    Keep smiling, keep growing and keep being
+                    wonderfully yourself.
+
+                    <br><br>
+
+                    Wishing you a truly wonderful year ahead!
+                </p>
+
+                <button class="restart-button" id="restartButton">
+                    READ THE WISHES AGAIN ↻
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>TIMELESS ✦ A LITTLE CORNER FOR DEEPIKA</p>
+    </footer>
+
+
+    <script src="{{ url_for('static', filename='js/special_wishes.js') }}"></script>
+
+</body>
+</html>

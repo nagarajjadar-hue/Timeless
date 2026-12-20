@@ -1,0 +1,548 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --gold: #d8b46a;
+    --light-gold: #f5dfaa;
+    --purple: #170d29;
+    --dark: #080611;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #080611, #160c27, #090612);
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+.background-glow {
+    position: fixed;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    filter: blur(110px);
+    opacity: 0.22;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.glow-one {
+    background: #7d3cbb;
+    top: 10%;
+    left: -150px;
+}
+
+.glow-two {
+    background: #b68a42;
+    bottom: 0;
+    right: -150px;
+}
+
+#particles {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.particle {
+    position: absolute;
+    background: var(--light-gold);
+    border-radius: 50%;
+    opacity: 0.55;
+    animation: floatParticle linear infinite;
+}
+
+@keyframes floatParticle {
+    0% {
+        transform: translateY(100vh);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 0.6;
+    }
+
+    100% {
+        transform: translateY(-100px);
+        opacity: 0;
+    }
+}
+
+/* NAVIGATION */
+
+.top-nav {
+    width: 100%;
+    padding: 22px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+}
+
+.top-nav a {
+    text-decoration: none;
+    color: var(--light-gold);
+    font-size: 10px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.top-nav a:hover {
+    color: white;
+}
+
+.nav-title {
+    font-family: 'Cinzel', serif;
+    color: var(--gold);
+    letter-spacing: 5px;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+/* MAIN PAGE */
+
+.puzzle-page {
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 35px 20px 45px;
+    position: relative;
+    z-index: 1;
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.small-label {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.page-header h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(25px, 5vw, 43px);
+    color: var(--light-gold);
+    letter-spacing: 3px;
+    text-shadow: 0 0 25px rgba(216, 180, 106, 0.25);
+}
+
+.gold-line {
+    width: 110px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    margin: 20px auto;
+}
+
+.page-header p {
+    color: #c1b5cf;
+    font-size: 13px;
+    line-height: 1.9;
+    max-width: 550px;
+    margin: auto;
+}
+
+/* PUZZLE CARD */
+
+.puzzle-card {
+    max-width: 570px;
+    margin: auto;
+    padding: 30px;
+    background: linear-gradient(145deg, rgba(45, 29, 65, 0.85), rgba(12, 9, 22, 0.95));
+    border: 1px solid rgba(216, 180, 106, 0.4);
+    border-radius: 18px;
+    box-shadow:
+        0 20px 70px rgba(0, 0, 0, 0.5),
+        inset 0 0 35px rgba(216, 180, 106, 0.04);
+    text-align: center;
+}
+
+.puzzle-top {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.puzzle-top span {
+    color: var(--gold);
+    font-size: 20px;
+}
+
+.puzzle-top h2 {
+    font-family: 'Cinzel', serif;
+    color: var(--light-gold);
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.puzzle-info {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 22px;
+}
+
+.info-box {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.info-label {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #b8a6c9;
+}
+
+.info-box strong {
+    font-family: 'Cinzel', serif;
+    color: var(--gold);
+    font-size: 20px;
+}
+
+/* PUZZLE BOARD */
+
+.puzzle-board {
+    width: min(100%, 390px);
+    aspect-ratio: 1 / 1;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+
+    gap: 3px;
+    padding: 5px;
+
+    background: rgba(216, 180, 106, 0.65);
+    border: 1px solid var(--gold);
+    border-radius: 7px;
+
+    overflow: hidden;
+
+    box-shadow: 0 0 35px rgba(216, 180, 106, 0.13);
+
+    transition:
+        gap 0.4s ease,
+        padding 0.4s ease,
+        border-radius 0.4s ease,
+        background 0.4s ease;
+}
+
+.loading-message {
+    grid-column: 1 / -1;
+    grid-row: 1 / -1;
+    display: grid;
+    place-items: center;
+    color: var(--light-gold);
+    font-size: 13px;
+}
+
+.puzzle-piece {
+    width: 100%;
+    height: 100%;
+
+    border: none;
+    padding: 0;
+    margin: 0;
+
+    border-radius: 2px;
+
+    background-repeat: no-repeat;
+    background-size: 300% 300%;
+
+    cursor: grab;
+    touch-action: none;
+
+    transition:
+        transform 0.18s,
+        filter 0.18s,
+        border-radius 0.4s;
+
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.puzzle-piece:active {
+    cursor: grabbing;
+}
+
+.puzzle-piece.selected {
+    outline: 3px solid var(--light-gold);
+    outline-offset: -3px;
+    filter: brightness(1.2);
+    transform: scale(0.96);
+    z-index: 2;
+}
+
+.puzzle-piece.dragging {
+    opacity: 0.55;
+    transform: scale(0.92);
+}
+
+.puzzle-piece.correct {
+    animation: correctPiece 0.45s ease;
+}
+
+@keyframes correctPiece {
+    50% {
+        filter: brightness(1.5);
+    }
+}
+
+/* COMPLETED PUZZLE - FULL PHOTO VIEW */
+
+.puzzle-board:has(.puzzle-piece.correct) {
+    gap: 0;
+    padding: 0;
+
+    border: none;
+    border-radius: 0;
+
+    background: transparent;
+
+    box-shadow: 0 0 40px rgba(216, 180, 106, 0.3);
+}
+
+.puzzle-board:has(.puzzle-piece.correct) .puzzle-piece {
+    border-radius: 0;
+    outline: none;
+    transform: none;
+    opacity: 1;
+}
+
+/* MESSAGE */
+
+.puzzle-message {
+    color: #d3c5df;
+    font-size: 12px;
+    line-height: 1.8;
+    margin: 22px 0;
+}
+
+/* BUTTONS */
+
+.puzzle-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.royal-button {
+    padding: 13px 25px;
+    border: 1px solid var(--gold);
+    border-radius: 5px;
+    background: linear-gradient(135deg, #5a3b65, #241431);
+    color: var(--light-gold);
+    font-family: 'Cinzel', serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.royal-button:hover {
+    background: linear-gradient(135deg, #806044, #42223e);
+    box-shadow: 0 0 25px rgba(216, 180, 106, 0.25);
+    transform: translateY(-3px);
+}
+
+/* COMPLETION */
+
+.completion-message {
+    display: none;
+    margin-top: 25px;
+    padding: 25px 15px;
+    border-top: 1px solid rgba(216, 180, 106, 0.3);
+    animation: revealCompletion 0.8s ease forwards;
+}
+
+.completion-message.show {
+    display: block;
+}
+
+.completion-icon {
+    color: var(--gold);
+    font-size: 35px;
+    margin-bottom: 10px;
+    animation: starGlow 2s infinite alternate;
+}
+
+.completion-message h2 {
+    font-family: 'Cinzel', serif;
+    color: var(--light-gold);
+    font-size: 21px;
+    letter-spacing: 2px;
+}
+
+.completion-message p {
+    color: #cbbdd8;
+    font-size: 12px;
+    margin: 12px 0 22px;
+    line-height: 1.8;
+}
+
+.return-button {
+    display: inline-block;
+    padding: 12px 20px;
+    border: 1px solid var(--gold);
+    color: var(--light-gold);
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.return-button:hover {
+    background: rgba(216, 180, 106, 0.15);
+}
+
+@keyframes revealCompletion {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes starGlow {
+    from {
+        text-shadow: 0 0 5px var(--gold);
+        transform: scale(1);
+    }
+
+    to {
+        text-shadow: 0 0 25px var(--gold);
+        transform: scale(1.15);
+    }
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    color: var(--gold);
+    font-size: 9px;
+    letter-spacing: 3px;
+    margin-top: 45px;
+}
+
+footer p {
+    color: #9f91ae;
+    letter-spacing: 1px;
+    font-size: 10px;
+    margin-top: 9px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .top-nav {
+        padding: 17px 4%;
+    }
+
+    .top-nav a {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .nav-title {
+        font-size: 13px;
+        letter-spacing: 3px;
+    }
+
+    .puzzle-page {
+        padding: 35px 14px;
+    }
+
+    .page-header {
+        margin-bottom: 25px;
+    }
+
+    .small-label {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+
+    .page-header p {
+        font-size: 11px;
+        padding: 0 10px;
+    }
+
+    .puzzle-card {
+        padding: 20px 12px;
+        border-radius: 13px;
+    }
+
+    .puzzle-top {
+        gap: 8px;
+    }
+
+    .puzzle-top h2 {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .puzzle-info {
+        gap: 35px;
+    }
+
+    .puzzle-board {
+        width: min(100%, 340px);
+        gap: 2px;
+        padding: 3px;
+    }
+
+    .puzzle-message {
+        font-size: 10px;
+    }
+
+    .royal-button {
+        padding: 12px 16px;
+        font-size: 9px;
+    }
+
+    .completion-message h2 {
+        font-size: 17px;
+    }
+
+    footer {
+        font-size: 8px;
+        line-height: 1.8;
+    }
+}
+
+@media (max-width: 360px) {
+
+    .top-nav a {
+        font-size: 7px;
+    }
+
+    .nav-title {
+        font-size: 11px;
+    }
+
+    .puzzle-card {
+        padding: 15px 9px;
+    }
+}

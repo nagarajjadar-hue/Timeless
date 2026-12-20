@@ -1,0 +1,148 @@
+\<!DOCTYPE html>
+
+\<html lang="en"> \<head>     \<meta charset="UTF-8">     \<meta name="viewport" content="width=device-width, initial-scale=1.0">     \<title>Hidden Objects | TIMELESS\</title>
+
+```
+<link rel="stylesheet" href="{{ url_for('static', filename='css/game_hidden.css') }}">
+```
+
+\</head>
+\<body>
+
+```
+<div class="background-glow"></div>
+<div id="particles"></div>
+
+<header class="game-header">
+    <a href="/games" class="back-button">← Back to Games</a>
+    <div class="brand">TIMELESS</div>
+    <div class="header-label">GAME 06</div>
+</header>
+
+<main class="game-container">
+
+    <section class="intro-section" id="introSection">
+        <div class="game-icon">🔍</div>
+        <p class="eyebrow">A LITTLE CHALLENGE FOR YOU</p>
+        <h1>Hidden <span>Objects</span></h1>
+
+        <p class="intro-description">
+            Something is hiding inside this magical room.
+            Look carefully, find every object and prove your observation skills!
+        </p>
+
+        <div class="intro-details">
+            <div>
+                <span>🎯</span>
+                <strong>Find Objects</strong>
+            </div>
+            <div>
+                <span>⏳</span>
+                <strong>Beat The Timer</strong>
+            </div>
+            <div>
+                <span>💡</span>
+                <strong>Use Hints</strong>
+            </div>
+        </div>
+
+        <button class="primary-button" id="startButton">
+            ENTER THE ROOM →
+        </button>
+    </section>
+
+
+    <section class="game-section hidden" id="gameSection">
+
+        <div class="game-heading">
+            <p class="eyebrow">THE MYSTERY ROOM</p>
+            <h1>Find The <span>Hidden Objects</span></h1>
+            <p>Look closely and tap the objects you discover.</p>
+        </div>
+
+        <div class="game-stats">
+            <div class="stat-card">
+                <span>⏱️ TIME</span>
+                <strong id="timer">00:00</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>⭐ SCORE</span>
+                <strong id="score">0</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>🎯 FOUND</span>
+                <strong id="foundCount">0 / 8</strong>
+            </div>
+        </div>
+
+        <div class="target-panel">
+            <h3>FIND THESE OBJECTS</h3>
+            <div class="target-list" id="targetList"></div>
+        </div>
+
+        <div class="room-wrapper">
+            <div class="room-top-label">
+                <span>✨ THE MYSTERY ROOM</span>
+                <span>LEVEL 01</span>
+            </div>
+
+            <div class="room-scene" id="roomScene">
+                <div class="room-loading">
+                    Preparing your mystery room...
+                </div>
+            </div>
+        </div>
+
+        <div class="game-controls">
+            <button class="secondary-button" id="hintButton">
+                💡 GET A HINT
+            </button>
+
+            <button class="secondary-button" id="restartButton">
+                ↻ RESTART
+            </button>
+        </div>
+
+        <p class="hint-message" id="hintMessage"></p>
+        <p class="game-feedback" id="gameFeedback"></p>
+
+    </section>
+
+
+    <section class="result-section hidden" id="resultSection">
+        <div class="result-icon">🏆</div>
+        <p class="eyebrow">MYSTERY SOLVED</p>
+        <h1>Amazing <span>Explorer!</span></h1>
+
+        <p class="result-description" id="resultDescription">
+            You found every hidden object!
+        </p>
+
+        <div class="result-stats">
+            <div>
+                <span>FINAL SCORE</span>
+                <strong id="finalScore">0</strong>
+            </div>
+
+            <div>
+                <span>TIME TAKEN</span>
+                <strong id="finalTime">00:00</strong>
+            </div>
+        </div>
+
+        <button class="primary-button" id="playAgainButton">
+            PLAY AGAIN ↻
+        </button>
+
+        <a href="/games" class="home-link">← Back to Games Zone</a>
+    </section>
+
+</main>
+
+<script src="{{ url_for('static', filename='js/game_hidden.js') }}"></script>
+```
+
+\</body>
+\</html>

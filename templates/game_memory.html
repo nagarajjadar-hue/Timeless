@@ -1,0 +1,139 @@
+\<!DOCTYPE html>
+
+\<html lang="en">
+
+\<head>     \<meta charset="UTF-8">     \<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+```
+<title>Memory Match | TIMELESS</title>
+
+<link rel="stylesheet"
+      href="{{ url_for('static', filename='css/game_memory.css') }}">
+```
+
+\</head>
+
+\<body>
+
+```
+<div class="background-glow"></div>
+
+<header class="top-bar">
+
+    <a href="/games" class="back-button">← GAMES ZONE</a>
+
+    <div class="logo">TIMELESS</div>
+
+    <div class="game-label">GAME 01</div>
+
+</header>
+
+
+<main class="game-container">
+
+    <section class="hero">
+
+        <span class="eyebrow">TEST YOUR MEMORY</span>
+
+        <h1>MEMORY <span>MATCH</span></h1>
+
+        <div class="gold-line"></div>
+
+        <p>
+            Find all matching pairs, Deepu!
+            Let's see how sharp your memory is.
+        </p>
+
+    </section>
+
+
+    <section class="game-stats">
+
+        <div class="stat-box">
+            <span class="stat-label">MOVES</span>
+            <strong id="moves">0</strong>
+        </div>
+
+        <div class="stat-box">
+            <span class="stat-label">MATCHED</span>
+            <strong id="matched">0 / 8</strong>
+        </div>
+
+        <div class="stat-box">
+            <span class="stat-label">TIME</span>
+            <strong id="timer">00:00</strong>
+        </div>
+
+    </section>
+
+
+    <section class="memory-board" id="memoryBoard">
+
+        <!-- Cards will be created using JavaScript -->
+
+    </section>
+
+
+    <div class="game-controls">
+
+        <button id="restartButton" class="restart-button">
+            ↻ RESTART GAME
+        </button>
+
+    </div>
+
+
+    <section class="win-overlay" id="winOverlay">
+
+        <div class="win-card">
+
+            <div class="trophy">🏆</div>
+
+            <span class="eyebrow">WELL DONE!</span>
+
+            <h2>YOU DID IT, DEEPU!</h2>
+
+            <p>
+                Amazing memory!
+                You found all the matching pairs.
+            </p>
+
+            <div class="final-stats">
+
+                <div>
+                    <span>TIME</span>
+                    <strong id="finalTime">00:00</strong>
+                </div>
+
+                <div>
+                    <span>MOVES</span>
+                    <strong id="finalMoves">0</strong>
+                </div>
+
+            </div>
+
+            <button id="playAgainButton">
+                PLAY AGAIN ↻
+            </button>
+
+            <a href="/games" class="return-link">
+                RETURN TO GAMES
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+        MADE WITH CARE <span>✦</span> FOR DEEPIKA
+    </footer>
+
+</main>
+
+
+<script src="{{ url_for('static', filename='js/game_memory.js') }}"></script>
+```
+
+\</body>
+\</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090610">
+
+    <title>Gang Photo Wall | TIMELESS</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/gang_wall.css') }}">
+</head>
+
+<body>
+
+<div class="background-glow glow-one"></div>
+<div class="background-glow glow-two"></div>
+<div class="particles" id="particles"></div>
+
+<nav class="navbar">
+    <a href="{{ url_for('gang') }}" class="nav-link">← Back to Gang</a>
+
+    <div class="nav-logo">TIMELESS</div>
+
+    <a href="{{ url_for('home') }}" class="nav-link">Home</a>
+</nav>
+
+<header class="hero">
+
+    <span class="eyebrow">A WALL FULL OF MEMORIES</span>
+
+    <h1>OUR <span>MEMORY</span> WALL</h1>
+
+    <p>
+        Every photograph is a little piece of our story.<br>
+        Every smile deserves a place here.
+    </p>
+
+    <div class="hero-line"></div>
+
+</header>
+
+<main class="gallery-section">
+
+    <div class="section-heading">
+        <span class="small-label">CAPTURED FOREVER</span>
+
+        <h2>Moments Worth Keeping</h2>
+
+        <p>A beautiful collection of our gang memories.</p>
+    </div>
+
+    <div class="photo-wall" id="photoWall">
+
+        <div class="empty-state" id="emptyState">
+
+            <div class="empty-icon">✦</div>
+
+            <h3>Our Memory Wall Awaits</h3>
+
+            <p>
+                Our beautiful memories will live here.
+                Add your gang photographs and watch this wall come alive.
+            </p>
+
+            <span>FRIENDSHIP · MEMORIES · TOGETHERNESS</span>
+
+        </div>
+
+    </div>
+
+</main>
+
+<div class="lightbox" id="lightbox">
+
+    <button class="close-lightbox" id="closeLightbox" aria-label="Close">
+        ×
+    </button>
+
+    <button class="lightbox-arrow previous" id="previousPhoto" aria-label="Previous">
+        ‹
+    </button>
+
+    <div class="lightbox-content">
+
+        <img src="" alt="Gang memory" id="lightboxImage">
+
+        <div class="photo-counter" id="photoCounter"></div>
+
+    </div>
+
+    <button class="lightbox-arrow next" id="nextPhoto" aria-label="Next">
+        ›
+    </button>
+
+</div>
+
+<footer class="footer">
+
+    <div class="footer-star">✦</div>
+
+    <p>Good friends make memories that last a lifetime.</p>
+
+    <span>TIMELESS · OUR GANG MEMORIES</span>
+
+</footer>
+
+<script src="{{ url_for('static', filename='js/gang_wall.js') }}"></script>
+
+</body>
+</html>

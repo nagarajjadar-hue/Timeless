@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Movie | TIMELESS</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/cinematic_film.css') }}">
+</head>
+
+<body>
+
+    <div class="film-particles" id="filmParticles"></div>
+
+    <header class="film-header">
+        <a href="/cinematic" class="back-button">← Back to Cinematic World</a>
+        <div class="header-title">TIMELESS</div>
+    </header>
+
+    <main class="film-container">
+
+        <section class="film-intro">
+            <span class="eyebrow">EXPERIENCE 03</span>
+
+            <h1>MEMORY <span>MOVIE</span></h1>
+
+            <p>
+                Every picture holds a moment.
+                Every moment deserves its own little movie.
+            </p>
+
+            <div class="film-decoration">✦ ───── ✦ ───── ✦</div>
+
+            <button id="startMovie" class="start-movie-button">
+                ▶ START THE MOVIE
+            </button>
+        </section>
+
+        <section class="movie-stage" id="movieStage">
+
+            <div class="film-reel film-reel-top">
+                <div class="reel-holes"></div>
+            </div>
+
+            <div class="movie-screen">
+
+                <div class="screen-frame">
+
+                    <div class="movie-placeholder" id="moviePlaceholder">
+                        <div class="placeholder-icon">🎞️</div>
+                        <h2>Your Memory Movie Awaits</h2>
+                        <p>
+                            Add photos to Deepika's photo folder
+                            to bring this movie to life.
+                        </p>
+                    </div>
+
+                    <img
+                        src=""
+                        alt="Deepika Memory"
+                        id="moviePhoto"
+                        class="movie-photo"
+                    >
+
+                    <div class="movie-caption" id="movieCaption">
+                        A beautiful moment
+                    </div>
+
+                    <div class="movie-number" id="movieNumber">
+                        00 / 00
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="film-reel film-reel-bottom">
+                <div class="reel-holes"></div>
+            </div>
+
+        </section>
+
+        <section class="movie-controls" id="movieControls">
+
+            <button id="previousMovie" class="control-button">
+                ❮ Previous
+            </button>
+
+            <button id="playPauseMovie" class="play-button">
+                ▶ Play
+            </button>
+
+            <button id="nextMovie" class="control-button">
+                Next ❯
+            </button>
+
+        </section>
+
+        <section class="movie-progress-section">
+
+            <div class="progress-info">
+                <span>YOUR MEMORY JOURNEY</span>
+                <span id="progressText">0%</span>
+            </div>
+
+            <div class="progress-track">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+
+        </section>
+
+        <section class="movie-footer">
+            <p>
+                Some moments become memories.
+                Some memories become timeless.
+            </p>
+
+            <span>MADE WITH CARE • TIMELESS</span>
+        </section>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='js/cinematic_film.js') }}"></script>
+
+</body>
+</html>

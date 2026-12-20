@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TIMELESS | Your Little World</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/world.css') }}">
+</head>
+
+<body>
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <div class="particles" id="particles"></div>
+
+    <!-- NAVIGATION -->
+    <nav class="top-navigation">
+
+        <a href="/" class="logo">
+            TIMELESS<span>.</span>
+        </a>
+
+        <div class="nav-right">
+            <a href="/" class="nav-home">⌂ HOME</a>
+            <span class="nav-divider"></span>
+            <span class="nav-label">YOUR WORLD</span>
+        </div>
+
+    </nav>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="world-container">
+
+        <header class="world-header">
+
+            <div class="eyebrow">
+                ✦ A LITTLE WORLD CREATED JUST FOR YOU ✦
+            </div>
+
+            <h1>
+                YOUR LITTLE <span>WORLD</span>
+            </h1>
+
+            <div class="gold-line"></div>
+
+            <h2>WELCOME, DEEPIKA ❤️</h2>
+
+            <p class="intro-text">
+                Every picture has a story.
+                Every memory has a feeling.
+                And every little moment deserves to be remembered.
+            </p>
+
+            <p class="explore-text">
+                Take your time, explore everything and enjoy your little world.
+            </p>
+
+        </header>
+
+
+        <!-- EXPERIENCE CARDS -->
+        <section class="experience-grid">
+
+            <!-- DEEPIKA'S WORLD -->
+            <a href="/deepika" class="experience-card deepika-card">
+
+                <div class="card-number">01</div>
+
+                <div class="card-icon">👑</div>
+
+                <div class="card-content">
+                    <span class="card-label">JUST FOR YOU</span>
+                    <h3>DEEPIKA'S WORLD</h3>
+
+                    <p>
+                        A beautiful collection of your pictures,
+                        special moments and magical experiences.
+                    </p>
+                </div>
+
+                <div class="card-footer">
+                    EXPLORE YOUR WORLD <span>↗</span>
+                </div>
+
+            </a>
+
+
+            <!-- OUR GANG MEMORIES -->
+            <a href="/gang" class="experience-card gang-card">
+
+                <div class="card-number">02</div>
+
+                <div class="card-icon">🫂</div>
+
+                <div class="card-content">
+                    <span class="card-label">TOGETHER FOREVER</span>
+                    <h3>OUR GANG MEMORIES</h3>
+
+                    <p>
+                        Relive our crazy moments, group pictures
+                        and unforgettable memories.
+                    </p>
+                </div>
+
+                <div class="card-footer">
+                    EXPLORE MEMORIES <span>↗</span>
+                </div>
+
+            </a>
+
+
+            <!-- FUN AND GAMES -->
+            <a href="/games" class="experience-card games-card">
+
+                <div class="card-number">03</div>
+
+                <div class="card-icon">🎮</div>
+
+                <div class="card-content">
+                    <span class="card-label">LET'S HAVE SOME FUN</span>
+                    <h3>FUN & GAMES ZONE</h3>
+
+                    <p>
+                        Play exciting games, solve puzzles
+                        and enjoy some fun challenges.
+                    </p>
+                </div>
+
+                <div class="card-footer">
+                    LET'S PLAY <span>↗</span>
+                </div>
+
+            </a>
+
+
+            <!-- CINEMATIC EXPERIENCES -->
+            <a href="/cinematic" class="experience-card cinematic-card">
+
+                <div class="card-number">04</div>
+
+                <div class="card-icon">🎬</div>
+
+                <div class="card-content">
+                    <span class="card-label">A MAGICAL EXPERIENCE</span>
+                    <h3>CINEMATIC EXPERIENCES</h3>
+
+                    <p>
+                        Discover beautiful 3D effects,
+                        cinematic reveals and photo animations.
+                    </p>
+                </div>
+
+                <div class="card-footer">
+                    EXPERIENCE MAGIC <span>↗</span>
+                </div>
+
+            </a>
+
+
+            <!-- SPECIAL CORNER -->
+            <a href="/special" class="experience-card special-card">
+
+                <div class="card-number">05</div>
+
+                <div class="card-icon">💌</div>
+
+                <div class="card-content">
+                    <span class="card-label">A FEW WORDS FOR YOU</span>
+                    <h3>SPECIAL CORNER</h3>
+
+                    <p>
+                        Little messages, appreciation,
+                        birthday wishes and friendship notes.
+                    </p>
+                </div>
+
+                <div class="card-footer">
+                    OPEN YOUR CORNER <span>↗</span>
+                </div>
+
+            </a>
+
+
+            <!-- SECRET WORLD -->
+            <a href="/secret" class="experience-card secret-card">
+
+                <div class="card-number">06</div>
+
+                <div class="card-icon">🎁</div>
+
+                <div class="card-content">
+                    <span class="card-label">SOMETHING IS WAITING</span>
+                    <h3>SECRET WORLD</h3>
+
+                    <p>
+                        Discover hidden surprises,
+                        secret messages and mystery challenges.
+                    </p>
+                </div>
+
+                <div class="card-footer">
+                    DISCOVER THE SECRET <span>↗</span>
+                </div>
+
+            </a>
+
+        </section>
+
+
+        <!-- BOTTOM MESSAGE -->
+        <section class="bottom-message">
+
+            <div class="bottom-star">✦</div>
+
+            <p>
+                No rush, Deepu. There is always something
+                beautiful waiting to be discovered.
+            </p>
+
+            <span>MADE WITH CARE, JUST FOR YOU ❤️</span>
+
+        </section>
+
+    </main>
+
+
+    <footer class="world-footer">
+        TIMELESS © 2026 — SOME MEMORIES LAST FOREVER.
+    </footer>
+
+
+    <script src="{{ url_for('static', filename='js/world.js') }}"></script>
+
+</body>
+</html>

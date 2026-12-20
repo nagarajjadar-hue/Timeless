@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gang Gallery | TIMELESS</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/gang_gallery.css') }}">
+
+</head>
+
+<body>
+
+<div class="background-glow glow-one"></div>
+<div class="background-glow glow-two"></div>
+<div id="particles"></div>
+
+<nav class="navbar">
+    <a href="/gang" class="nav-link">← BACK TO GANG</a>
+    <div class="nav-logo">TIMELESS</div>
+    <a href="/" class="nav-link">HOME</a>
+</nav>
+
+<main class="gallery-container">
+
+    <header class="gallery-header">
+        <div class="top-label">A COLLECTION OF UNFORGETTABLE MOMENTS</div>
+
+        <h1>GANG <span>GALLERY</span></h1>
+
+        <div class="gold-divider"></div>
+
+        <p>
+            Every picture has a story.<br>
+            Every moment becomes a memory.
+        </p>
+    </header>
+
+    <section class="carousel-section">
+
+        <div class="carousel-stage" id="carouselStage">
+            <div class="photo-carousel" id="photoGallery"></div>
+        </div>
+
+        <div class="empty-gallery" id="emptyGallery" hidden>
+            <div class="empty-icon">✧</div>
+            <h2>OUR MEMORIES ARE WAITING</h2>
+            <p>
+                Add your gang photographs to the gang images folder.
+                Your memories will appear here automatically.
+            </p>
+        </div>
+
+        <div class="gallery-controls" id="galleryControls">
+            <button id="previousPhoto" class="control-button" aria-label="Previous photo">❮</button>
+            <div class="control-caption">EXPLORE OUR MEMORIES</div>
+            <button id="nextPhoto" class="control-button" aria-label="Next photo">❯</button>
+        </div>
+
+        <div class="gallery-instruction">
+            DRAG TO ROTATE · TAP A PHOTO TO VIEW
+        </div>
+
+    </section>
+
+    <footer class="gallery-footer">
+        <div class="footer-decoration">✦ &nbsp; ✧ &nbsp; ✦</div>
+        <p>GOOD FRIENDS. GREAT MEMORIES. TIMELESS MOMENTS.</p>
+        <span>MADE WITH CARE FOR DEEPIKA & THE GANG</span>
+    </footer>
+
+</main>
+
+<div class="photo-viewer" id="photoViewer">
+    <button class="viewer-close" id="viewerClose" aria-label="Close viewer">×</button>
+    <button class="viewer-arrow viewer-previous" id="viewerPrevious" aria-label="Previous photo">❮</button>
+
+    <div class="viewer-content">
+        <img id="viewerImage" src="" alt="Gang memory">
+        <p id="viewerCaption"></p>
+    </div>
+
+    <button class="viewer-arrow viewer-next" id="viewerNext" aria-label="Next photo">❯</button>
+</div>
+
+<script src="{{ url_for('static', filename='js/gang_gallery.js') }}"></script>
+
+</body>
+</html>

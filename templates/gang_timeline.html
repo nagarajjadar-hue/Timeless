@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gang Timeline | TIMELESS</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/gang_timeline.css') }}">
+</head>
+<body>
+
+<div class="background-glow glow-one"></div>
+<div class="background-glow glow-two"></div>
+<div class="particles" id="particles"></div>
+
+<nav class="navbar">
+    <a href="{{ url_for('gang') }}" class="nav-link">← Back to Gang</a>
+    <div class="nav-logo">TIMELESS</div>
+    <a href="{{ url_for('home') }}" class="nav-link">Home</a>
+</nav>
+
+<main>
+    <header class="hero">
+        <span class="eyebrow">A JOURNEY OF FRIENDSHIP</span>
+        <h1>OUR <span>GANG</span> STORY</h1>
+        <p>
+            Every picture holds a memory.<br>
+            Every memory tells a story.
+        </p>
+        <div class="hero-line"></div>
+    </header>
+
+    <section class="timeline-section">
+        <div class="section-heading">
+            <span class="small-label">THE MOMENTS WE SHARE</span>
+            <h2>Our Friendship Timeline</h2>
+            <p>A little journey through our unforgettable memories.</p>
+        </div>
+
+        <div class="timeline" id="timeline">
+            <div class="timeline-line"></div>
+            <div class="timeline-empty" id="timelineEmpty">
+                <div class="empty-icon">✦</div>
+                <h3>Our Story Is Waiting</h3>
+                <p>
+                    The best memories are yet to be placed here.
+                    Add your gang photos to begin this beautiful journey.
+                </p>
+                <span class="empty-note">MORE MEMORIES · MORE SMILES · FOREVER FRIENDS</span>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-star">✦</div>
+        <p>Some friendships make ordinary moments extraordinary.</p>
+        <span>TIMELESS · OUR GANG MEMORIES</span>
+    </footer>
+</main>
+
+<script src="{{ url_for('static', filename='js/gang_timeline.js') }}"></script>
+
+</body>
+</html>

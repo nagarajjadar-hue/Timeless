@@ -1,0 +1,449 @@
+/* ==========================================
+TIMELESS - GANG FRIENDSHIP TIMELINE
+MIDNIGHT PURPLE + ROSE GOLD
+========================================== */
+
+{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+:root {
+--gold: #d9ad72;
+--rose: #e6a6a9;
+--purple: #21142f;
+--background: #090711;
+--text: #f5edf5;
+--muted: #b7aaba;
+}
+
+body {
+min-height: 100vh;
+overflow-x: hidden;
+color: var(--text);
+background:
+radial-gradient(ellipse at 15% 20%, #291536 0%, transparent 45%),
+radial-gradient(ellipse at 85% 75%, #20122d 0%, transparent 40%),
+var(--background);
+font-family: Georgia, "Times New Roman", serif;
+}
+
+.background-glow {
+position: fixed;
+width: 350px;
+height: 350px;
+border-radius: 50%;
+filter: blur(110px);
+opacity: 0.18;
+pointer-events: none;
+z-index: -1;
+}
+
+.glow-one {
+top: 10%;
+left: -150px;
+background: #9b4d9e;
+}
+
+.glow-two {
+right: -150px;
+bottom: 5%;
+background: #bd825e;
+}
+
+.particles {
+position: fixed;
+inset: 0;
+overflow: hidden;
+pointer-events: none;
+z-index: -1;
+}
+
+.particle {
+position: absolute;
+width: 3px;
+height: 3px;
+border-radius: 50%;
+background: var(--gold);
+opacity: 0.5;
+animation: floatParticle 9s linear infinite;
+}
+
+@keyframes floatParticle {
+from {
+transform: translateY(105vh) scale(0.5);
+opacity: 0;
+}
+
+20% {
+    opacity: 0.6;
+}
+
+to {
+    transform: translateY(-10vh) scale(1.4);
+    opacity: 0;
+}
+
+}
+
+/* NAVBAR */
+
+.navbar {
+width: 100%;
+min-height: 75px;
+padding: 18px 7%;
+display: flex;
+justify-content: space-between;
+align-items: center;
+border-bottom: 1px solid rgba(217, 173, 114, 0.16);
+background: rgba(9, 7, 17, 0.65);
+backdrop-filter: blur(15px);
+}
+
+.nav-link {
+color: #d8cbdc;
+text-decoration: none;
+font-family: Arial, sans-serif;
+font-size: 13px;
+transition: 0.3s;
+}
+
+.nav-link:hover {
+color: var(--gold);
+}
+
+.nav-logo {
+color: var(--gold);
+font-size: 19px;
+letter-spacing: 6px;
+}
+
+/* HERO */
+
+.hero {
+text-align: center;
+padding: 95px 20px 70px;
+}
+
+.eyebrow,
+.small-label {
+color: var(--gold);
+font-family: Arial, sans-serif;
+font-size: 10px;
+letter-spacing: 5px;
+}
+
+.hero h1 {
+margin: 25px 0 18px;
+font-size: clamp(42px, 8vw, 82px);
+font-weight: normal;
+letter-spacing: 5px;
+}
+
+.hero h1 span {
+color: var(--gold);
+}
+
+.hero p {
+color: var(--muted);
+font-size: 17px;
+line-height: 1.9;
+font-style: italic;
+}
+
+.hero-line {
+width: 75px;
+height: 1px;
+margin: 30px auto 0;
+background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+/* TIMELINE SECTION */
+
+.timeline-section {
+max-width: 1050px;
+margin: 0 auto;
+padding: 30px 25px 100px;
+}
+
+.section-heading {
+text-align: center;
+margin-bottom: 75px;
+}
+
+.section-heading h2 {
+margin: 18px 0 12px;
+font-size: clamp(27px, 5vw, 42px);
+font-weight: normal;
+}
+
+.section-heading p {
+color: var(--muted);
+font-family: Arial, sans-serif;
+font-size: 13px;
+}
+
+/* TIMELINE */
+
+.timeline {
+position: relative;
+min-height: 350px;
+padding: 30px 0;
+}
+
+.timeline-line {
+position: absolute;
+top: 0;
+bottom: 0;
+left: 50%;
+width: 1px;
+background: linear-gradient(
+to bottom,
+transparent,
+var(--gold),
+var(--rose),
+var(--gold),
+transparent
+);
+opacity: 0.65;
+}
+
+/* EMPTY STATE */
+
+.timeline-empty {
+position: relative;
+z-index: 1;
+max-width: 460px;
+margin: 0 auto;
+padding: 55px 30px;
+text-align: center;
+border: 1px solid rgba(217, 173, 114, 0.25);
+border-radius: 18px;
+background: rgba(30, 20, 42, 0.88);
+box-shadow: 0 20px 70px rgba(0, 0, 0, 0.3);
+backdrop-filter: blur(12px);
+}
+
+.empty-icon {
+color: var(--gold);
+font-size: 42px;
+margin-bottom: 20px;
+animation: starGlow 3s ease-in-out infinite;
+}
+
+@keyframes starGlow {
+0%, 100% {
+transform: scale(1);
+opacity: 0.65;
+}
+
+50% {
+    transform: scale(1.2);
+    opacity: 1;
+}
+
+}
+
+.timeline-empty h3 {
+font-size: 27px;
+font-weight: normal;
+margin-bottom: 15px;
+}
+
+.timeline-empty p {
+color: var(--muted);
+font-family: Arial, sans-serif;
+font-size: 13px;
+line-height: 1.9;
+}
+
+.empty-note {
+display: block;
+margin-top: 25px;
+color: var(--gold);
+font-family: Arial, sans-serif;
+font-size: 9px;
+letter-spacing: 2px;
+line-height: 2;
+}
+
+/* FUTURE TIMELINE CARDS */
+
+.timeline-item {
+position: relative;
+width: 50%;
+padding: 20px 45px;
+animation: revealItem 0.8s ease both;
+}
+
+.timeline-item:nth-child(even) {
+margin-left: 50%;
+}
+
+.timeline-item::before {
+content: "";
+position: absolute;
+top: 35px;
+right: -7px;
+width: 13px;
+height: 13px;
+border-radius: 50%;
+background: var(--gold);
+box-shadow: 0 0 15px rgba(217, 173, 114, 0.8);
+}
+
+.timeline-item:nth-child(even)::before {
+right: auto;
+left: -6px;
+}
+
+.timeline-card {
+overflow: hidden;
+border: 1px solid rgba(217, 173, 114, 0.25);
+border-radius: 14px;
+background: rgba(35, 23, 45, 0.85);
+transition: transform 0.4s, border-color 0.4s;
+}
+
+.timeline-card:hover {
+transform: translateY(-7px);
+border-color: var(--gold);
+}
+
+.timeline-card img {
+display: block;
+width: 100%;
+max-height: 280px;
+object-fit: cover;
+}
+
+.timeline-card-content {
+padding: 20px;
+}
+
+.timeline-card-content h3 {
+color: var(--gold);
+font-size: 21px;
+font-weight: normal;
+margin-bottom: 9px;
+}
+
+.timeline-card-content p {
+color: var(--muted);
+font-family: Arial, sans-serif;
+font-size: 12px;
+line-height: 1.7;
+}
+
+@keyframes revealItem {
+from {
+opacity: 0;
+transform: translateY(25px);
+}
+
+to {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+}
+
+/* FOOTER */
+
+.footer {
+padding: 45px 20px;
+text-align: center;
+border-top: 1px solid rgba(217, 173, 114, 0.15);
+}
+
+.footer-star {
+color: var(--gold);
+font-size: 25px;
+margin-bottom: 15px;
+}
+
+.footer p {
+color: #d8cbdc;
+font-size: 16px;
+font-style: italic;
+}
+
+.footer span {
+display: block;
+margin-top: 18px;
+color: var(--gold);
+font-family: Arial, sans-serif;
+font-size: 9px;
+letter-spacing: 3px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 650px) {
+
+.navbar {
+    padding: 16px 5%;
+}
+
+.nav-logo {
+    font-size: 14px;
+    letter-spacing: 3px;
+}
+
+.nav-link {
+    font-size: 11px;
+}
+
+.hero {
+    padding: 75px 15px 55px;
+}
+
+.hero h1 {
+    letter-spacing: 2px;
+}
+
+.hero p {
+    font-size: 14px;
+}
+
+.timeline-section {
+    padding: 20px 18px 70px;
+}
+
+.section-heading {
+    margin-bottom: 55px;
+}
+
+.timeline-line {
+    left: 12px;
+}
+
+.timeline-item,
+.timeline-item:nth-child(even) {
+    width: 100%;
+    margin-left: 0;
+    padding: 18px 0 18px 40px;
+}
+
+.timeline-item::before,
+.timeline-item:nth-child(even)::before {
+    left: 6px;
+    right: auto;
+}
+
+.timeline-empty {
+    padding: 40px 22px;
+    margin-left: 28px;
+}
+
+.timeline-empty h3 {
+    font-size: 23px;
+}
+
+.footer p {
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+}

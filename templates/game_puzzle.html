@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIMELESS | Puzzle Challenge</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/game_puzzle.css') }}">
+</head>
+<body>
+
+    <div class="particles" id="particles"></div>
+
+    <a href="/games" class="back-button">← BACK TO GAMES</a>
+
+    <main class="game-container">
+
+        <header class="game-header">
+            <span class="eyebrow">TIMELESS • FUN & GAMES</span>
+            <h1>PUZZLE <span>CHALLENGE</span></h1>
+            <p>Every little piece brings the picture together.</p>
+        </header>
+
+        <section class="game-info">
+            <div class="info-card">
+                <span>MOVES</span>
+                <strong id="moveCount">0</strong>
+            </div>
+
+            <div class="info-card">
+                <span>TIME</span>
+                <strong id="timer">00:00</strong>
+            </div>
+        </section>
+
+        <section class="puzzle-section">
+
+            <div class="puzzle-message" id="puzzleMessage">
+                Arrange all the pieces to complete the picture.
+            </div>
+
+            <div class="puzzle-board" id="puzzleBoard"></div>
+
+            <div class="game-buttons">
+                <button id="shuffleButton">SHUFFLE PUZZLE</button>
+                <button id="restartButton">RESTART</button>
+            </div>
+
+        </section>
+
+        <section class="win-overlay" id="winOverlay">
+            <div class="win-card">
+                <div class="trophy">🏆</div>
+                <h2>PUZZLE COMPLETED!</h2>
+                <p>Beautiful work! You brought every piece together.</p>
+
+                <div class="win-stats">
+                    <div>
+                        <span>MOVES</span>
+                        <strong id="finalMoves">0</strong>
+                    </div>
+
+                    <div>
+                        <span>TIME</span>
+                        <strong id="finalTime">00:00</strong>
+                    </div>
+                </div>
+
+                <button id="playAgainButton">PLAY AGAIN</button>
+                <a href="/games" class="menu-link">BACK TO GAMES</a>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='js/game_puzzle.js') }}"></script>
+
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funny Moments | TIMELESS</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/gang_funny.css') }}">
+
+</head>
+
+<body>
+
+<div class="background-glow glow-one"></div>
+<div class="background-glow glow-two"></div>
+<div id="particles"></div>
+
+<nav class="navbar">
+    <a href="/gang" class="nav-link">← BACK TO GANG</a>
+    <div class="nav-logo">TIMELESS</div>
+    <a href="/" class="nav-link">HOME</a>
+</nav>
+
+<main class="funny-container">
+
+    <header class="funny-hero">
+        <div class="hero-icon">😂</div>
+
+        <div class="hero-label">THE CRAZY SIDE OF FRIENDSHIP</div>
+
+        <h1>FUNNY MOMENTS</h1>
+
+        <div class="gold-line"></div>
+
+        <h2>OUR GANG, OUR MADNESS!</h2>
+
+        <p>
+            Deepu and the gang...
+            <br>
+            Too many memories, unlimited laughter
+            and absolutely no normal moments!
+        </p>
+    </header>
+
+    <section class="funny-intro">
+        <div class="intro-decoration">✦ &nbsp; ✧ &nbsp; ✦</div>
+
+        <h2>WARNING: TOO MUCH FUN AHEAD!</h2>
+
+        <p>
+            These are the moments that make our friendship special.
+            Some are silly, some are crazy,
+            but every moment deserves a smile.
+        </p>
+    </section>
+
+    <section class="memories-section">
+
+        <div class="section-heading">
+            <span>✦</span>
+            <h2>THE CRAZY COLLECTION</h2>
+            <span>✦</span>
+        </div>
+
+        <div id="funnyGallery" class="funny-grid"></div>
+
+        <div id="emptyFunny" class="empty-funny" hidden>
+            <div class="empty-icon">📸</div>
+
+            <h3>THE FUN IS WAITING!</h3>
+
+            <p>
+                Add your gang photos to
+                <strong>static/images/gang/</strong>
+                and your funny memories will appear here.
+            </p>
+
+            <div class="empty-decoration">✦ ✧ ✦</div>
+        </div>
+
+    </section>
+
+    <section class="funny-quote-section">
+
+        <div class="quote-icon">❝</div>
+
+        <p id="funnyQuote">
+            Friends who laugh together create memories forever.
+        </p>
+
+        <button id="quoteButton" class="quote-button">
+            ANOTHER FUNNY THOUGHT ✦
+        </button>
+
+    </section>
+
+    <footer class="funny-footer">
+        <div class="footer-stars">✦ &nbsp; ✧ &nbsp; ✦</div>
+
+        <h2>STAY CRAZY, STAY TOGETHER!</h2>
+
+        <p>
+            Because ordinary friendship was never our style.
+        </p>
+
+        <a href="/gang" class="back-button">
+            ← BACK TO OUR GANG
+        </a>
+
+        <div class="footer-note">
+            MADE WITH CARE FOR THE CRAZIEST GANG ❤️
+        </div>
+    </footer>
+
+</main>
+
+<script src="{{ url_for('static', filename='js/gang_funny.js') }}"></script>
+
+</body>
+</html>

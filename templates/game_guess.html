@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess The Person | TIMELESS</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/game_guess.css') }}">
+</head>
+<body>
+
+<div class="background-glow"></div>
+<div class="particles" id="particles"></div>
+
+<header>
+    <a href="/games" class="back-button">← Back to Games</a>
+    <div class="brand">TIMELESS</div>
+</header>
+
+<main class="game-container">
+
+    <section class="intro-section" id="introSection">
+        <div class="eyebrow">THE IDENTITY CHALLENGE</div>
+
+        <h1>GUESS THE <span>PERSON</span></h1>
+
+        <p>Read the clues carefully and discover who it is!</p>
+
+        <div class="mystery-icon">🕵️</div>
+
+        <div class="intro-card">
+            <h2>Can You Guess Who?</h2>
+
+            <p>
+                Every person has a story.
+                Every clue brings you closer to the answer.
+            </p>
+
+            <div class="game-info">
+                <div>
+                    <span>🔍</span>
+                    <strong>10</strong>
+                    <small>Challenges</small>
+                </div>
+
+                <div>
+                    <span>💡</span>
+                    <strong>Clues</strong>
+                    <small>To Discover</small>
+                </div>
+
+                <div>
+                    <span>🏆</span>
+                    <strong>100</strong>
+                    <small>Max Points</small>
+                </div>
+            </div>
+
+            <button class="start-button" id="startButton">
+                START CHALLENGE →
+            </button>
+        </div>
+    </section>
+
+
+    <section class="game-section hidden" id="gameSection">
+
+        <div class="game-status">
+            <span id="roundNumber">ROUND 1 / 10</span>
+            <span id="scoreDisplay">SCORE: 0</span>
+        </div>
+
+        <div class="progress-track">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <div class="mystery-card">
+
+            <div class="mystery-heading">
+                <span>🔐</span>
+                <h2>MYSTERY PERSON</h2>
+            </div>
+
+            <div class="mystery-avatar" id="mysteryAvatar">
+                ❓
+            </div>
+
+            <p class="clue-label">HERE ARE YOUR CLUES</p>
+
+            <div class="clue-list" id="clueList"></div>
+
+            <div class="answer-area">
+
+                <label for="answerInput">
+                    WHO DO YOU THINK IT IS?
+                </label>
+
+                <input
+                    type="text"
+                    id="answerInput"
+                    placeholder="Enter your guess..."
+                    autocomplete="off"
+                >
+
+                <button class="submit-button" id="submitButton">
+                    SUBMIT GUESS
+                </button>
+
+            </div>
+
+            <div class="feedback" id="feedback"></div>
+
+            <button class="next-button hidden" id="nextButton">
+                NEXT CHALLENGE →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <section class="result-section hidden" id="resultSection">
+
+        <div class="result-icon" id="resultIcon">🏆</div>
+
+        <div class="eyebrow">CHALLENGE COMPLETED</div>
+
+        <h1>YOU DID <span>IT!</span></h1>
+
+        <div class="result-card">
+
+            <p>YOUR FINAL SCORE</p>
+
+            <div class="final-score" id="finalScore">
+                0 / 100
+            </div>
+
+            <h2 id="resultMessage">Great Effort!</h2>
+
+            <p id="resultDescription">
+                Every clue was another little adventure.
+            </p>
+
+            <button class="start-button" id="restartButton">
+                PLAY AGAIN ↻
+            </button>
+
+        </div>
+
+        <a href="/games" class="home-link">
+            ← BACK TO GAMES ZONE
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+    TIMELESS · SOME MEMORIES ARE TOO BEAUTIFUL TO BE FORGOTTEN
+</footer>
+
+<script src="{{ url_for('static', filename='js/game_guess.js') }}"></script>
+
+</body>
+</html>

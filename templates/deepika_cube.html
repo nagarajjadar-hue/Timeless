@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+
+<html lang="en"> <head>     <meta charset="UTF-8">     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TIMELESS | Deepika's 3D Memory Cube</title>
+
+<link rel="stylesheet"
+      href="{{ url_for('static', filename='css/deepika_cube.css') }}">
+
+</head>
+
+<body>
+
+<div class="background-glow"></div>
+<div id="particles"></div>
+
+<nav class="top-navigation">
+
+    <a href="/deepika" class="back-button">
+        ← BACK TO DEEPIKA'S WORLD
+    </a>
+
+    <div class="nav-logo">TIMELESS</div>
+
+    <a href="/world" class="home-button">HOME</a>
+
+</nav>
+
+<header class="cube-hero">
+
+    <div class="hero-decoration">✦ &nbsp; ✧ &nbsp; ✦</div>
+
+    <div class="small-label">
+        A MAGICAL THREE-DIMENSIONAL EXPERIENCE
+    </div>
+
+    <h1>THE MEMORY <span>CUBE</span></h1>
+
+    <div class="gold-line"></div>
+
+    <p>
+        Six beautiful sides.
+        Countless possibilities.
+        A little cube holding special memories.
+    </p>
+
+    <div class="cube-subtitle">
+        MADE WITH CARE FOR YOU, DEEPU.
+    </div>
+
+</header>
+
+<main class="cube-container">
+
+    <section class="cube-stage">
+
+        <div class="cube-glow"></div>
+
+        <div id="memoryCube" class="memory-cube">
+
+            <div class="cube-face front"></div>
+            <div class="cube-face back"></div>
+            <div class="cube-face right"></div>
+            <div class="cube-face left"></div>
+            <div class="cube-face top"></div>
+            <div class="cube-face bottom"></div>
+
+        </div>
+
+    </section>
+
+    <div class="cube-controls">
+
+        <button id="rotateLeft" aria-label="Rotate left">
+            ❮
+        </button>
+
+        <button id="pauseRotation">
+            PAUSE ROTATION
+        </button>
+
+        <button id="rotateRight" aria-label="Rotate right">
+            ❯
+        </button>
+
+    </div>
+
+    <p class="cube-instruction">
+        DRAG TO ROTATE · EXPLORE EVERY SIDE
+    </p>
+
+    <div id="cubeCounter" class="cube-counter">
+        YOUR MEMORY COLLECTION
+    </div>
+
+    <section id="emptyCube" class="empty-cube" hidden>
+
+        <div class="empty-icon">✧</div>
+
+        <h2>A CUBE FULL OF POSSIBILITIES</h2>
+
+        <p>
+            Deepu, this little memory cube is waiting
+            for your beautiful photographs.
+
+            <br><br>
+
+            Soon, every side will hold a special moment
+            worth remembering.
+        </p>
+
+        <div class="empty-decoration">
+            ✦ &nbsp; ✧ &nbsp; ✦
+        </div>
+
+    </section>
+
+</main>
+
+<div id="cubePhotoViewer" class="cube-photo-viewer" hidden>
+
+    <button id="closeCubeViewer" class="close-viewer">
+        ✕
+    </button>
+
+    <div class="viewer-photo-container">
+
+        <img id="cubeViewerImage" src="" alt="Deepika's memory">
+
+        <p>A BEAUTIFUL MEMORY</p>
+
+    </div>
+
+</div>
+
+<footer class="cube-footer">
+
+    <div class="footer-line"></div>
+
+    <h3>TIMELESS</h3>
+
+    <p>
+        SOME MEMORIES ARE TOO BEAUTIFUL TO BE FORGOTTEN.
+    </p>
+
+</footer>
+
+<script src="{{ url_for('static', filename='js/deepika_cube.js') }}"></script>
+
+</body>
+</html>

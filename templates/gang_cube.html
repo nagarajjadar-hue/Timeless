@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>3D Gang Memory Cube | TIMELESS</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/gang_cube.css') }}">
+
+</head>
+
+<body>
+
+<div class="background-glow glow-one"></div>
+<div class="background-glow glow-two"></div>
+<div id="particles"></div>
+
+<nav class="navbar">
+    <a href="/gang" class="nav-link">← BACK TO GANG</a>
+    <div class="nav-logo">TIMELESS</div>
+    <a href="/" class="nav-link">HOME</a>
+</nav>
+
+<main class="cube-container">
+
+    <header class="cube-header">
+        <div class="top-label">SIX SIDES · COUNTLESS MEMORIES</div>
+
+        <h1>3D GANG <span>MEMORY CUBE</span></h1>
+
+        <div class="gold-divider"></div>
+
+        <p>
+            Every side holds a memory.<br>
+            Every memory tells our story.
+        </p>
+    </header>
+
+    <section class="cube-experience">
+
+        <div class="cube-scene" id="cubeScene">
+
+            <div class="memory-cube" id="memoryCube">
+
+                <div class="cube-face front">
+                    <div class="face-placeholder">✧</div>
+                </div>
+
+                <div class="cube-face back">
+                    <div class="face-placeholder">✧</div>
+                </div>
+
+                <div class="cube-face right">
+                    <div class="face-placeholder">✧</div>
+                </div>
+
+                <div class="cube-face left">
+                    <div class="face-placeholder">✧</div>
+                </div>
+
+                <div class="cube-face top">
+                    <div class="face-placeholder">✧</div>
+                </div>
+
+                <div class="cube-face bottom">
+                    <div class="face-placeholder">✧</div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="empty-cube" id="emptyCube" hidden>
+            <div class="empty-icon">✦</div>
+            <h2>OUR MEMORIES ARE WAITING</h2>
+            <p>
+                Add gang photographs to your gang images folder.
+                Your six-sided memory cube will come alive automatically.
+            </p>
+        </div>
+
+    </section>
+
+    <section class="cube-controls">
+
+        <button id="rotateLeft" class="cube-button">❮</button>
+
+        <button id="pauseButton" class="cube-button pause-button">
+            PAUSE ROTATION
+        </button>
+
+        <button id="rotateRight" class="cube-button">❯</button>
+
+    </section>
+
+    <p class="cube-instruction">
+        DRAG TO ROTATE · TAP A PHOTO TO VIEW
+    </p>
+
+    <footer class="cube-footer">
+        <div>✦ &nbsp; ✧ &nbsp; ✦</div>
+        <p>GOOD FRIENDS. GREAT MEMORIES. TIMELESS MOMENTS.</p>
+        <span>MADE WITH CARE FOR DEEPIKA & THE GANG</span>
+    </footer>
+
+</main>
+
+<div class="photo-viewer" id="photoViewer">
+
+    <button class="viewer-close" id="viewerClose">×</button>
+
+    <img id="viewerImage" src="" alt="Gang memory">
+
+    <p id="viewerCaption"></p>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/gang_cube.js') }}"></script>
+
+</body>
+</html>

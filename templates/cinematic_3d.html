@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Memory World | TIMELESS</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/cinematic_3d.css') }}">
+</head>
+<body>
+
+<div class="universe-glow"></div>
+<div id="particles"></div>
+
+<header class="top-bar">
+    <a href="/cinematic" class="back-button">← BACK</a>
+    <div class="brand">TIMELESS</div>
+    <div class="page-label">3D MEMORY WORLD</div>
+</header>
+
+<main class="main-container">
+
+    <section class="intro">
+        <p class="eyebrow">STEP INTO A WORLD OF MEMORIES</p>
+        <h1>A World Beyond<br><span>Ordinary Pictures</span></h1>
+        <p class="description">
+            Every picture is a memory. Every memory has its own place.
+            Explore this little universe of beautiful moments.
+        </p>
+    </section>
+
+    <section class="world-section">
+
+        <div class="world-heading">
+            <span></span>
+            <p>THE MEMORY UNIVERSE</p>
+            <span></span>
+        </div>
+
+        <div class="scene" id="scene">
+            <div class="memory-world" id="memoryWorld">
+
+                <div class="empty-world">
+                    <div class="empty-symbol">✧</div>
+                    <h2>Your Memory Universe Awaits</h2>
+                    <p>Add Deepika's photos to static/images/deepika/</p>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="world-controls">
+            <button id="rotateLeft" class="control-button">↶</button>
+            <button id="pauseButton" class="control-button pause-button">PAUSE ROTATION</button>
+            <button id="rotateRight" class="control-button">↷</button>
+        </div>
+
+        <div class="instruction">
+            <span>✦</span>
+            DRAG OR SWIPE TO EXPLORE THE MEMORY WORLD
+            <span>✦</span>
+        </div>
+
+        <div class="photo-count" id="photoCount">0 MEMORIES DISCOVERED</div>
+
+    </section>
+
+    <footer>
+        <p>Some memories deserve their own universe.</p>
+    </footer>
+
+</main>
+
+<script src="{{ url_for('static', filename='js/cinematic_3d.js') }}"></script>
+
+</body>
+</html>

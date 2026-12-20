@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TIMELESS | Spin The Wheel</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/game_wheel.css') }}">
+</head>
+
+<body>
+
+    <div class="particles" id="particles"></div>
+
+    <a href="/games" class="back-button">← BACK TO GAMES</a>
+
+    <main class="wheel-container">
+
+        <header class="wheel-header">
+
+            <span class="eyebrow">TIMELESS • FUN & GAMES</span>
+
+            <h1>SPIN THE <span>WHEEL</span></h1>
+
+            <p>One spin, one surprise. Let's see what destiny has for you!</p>
+
+        </header>
+
+
+        <section class="wheel-card">
+
+            <div class="wheel-instruction">
+                Ready for a little surprise?
+            </div>
+
+            <div class="wheel-wrapper">
+
+                <div class="wheel-pointer"></div>
+
+                <div class="wheel" id="wheel">
+
+                    <div class="wheel-center">
+                        <span>SPIN</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <button id="spinButton" class="spin-button">
+                ✨ SPIN THE WHEEL ✨
+            </button>
+
+            <p class="wheel-hint">
+                Let the wheel decide your next little adventure.
+            </p>
+
+        </section>
+
+
+        <section class="result-overlay" id="resultOverlay">
+
+            <div class="result-card">
+
+                <div class="result-icon">🎉</div>
+
+                <span class="result-label">YOUR SURPRISE IS</span>
+
+                <h2 id="resultTitle">AMAZING!</h2>
+
+                <p id="resultDescription">
+                    Your special challenge is waiting.
+                </p>
+
+                <button id="spinAgainButton">
+                    SPIN AGAIN
+                </button>
+
+                <a href="/games" class="menu-link">
+                    BACK TO GAMES
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='js/game_wheel.js') }}"></script>
+
+</body>
+</html>

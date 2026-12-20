@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIMELESS | Royal Memory Puzzle</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/deepika_puzzle.css') }}">
+
+</head>
+
+<body>
+
+<div class="background-glow glow-one"></div>
+<div class="background-glow glow-two"></div>
+<div id="particles"></div>
+
+<nav class="top-nav">
+    <a href="/deepika" class="back-button">← BACK TO DEEPIKA'S WORLD</a>
+    <div class="nav-title">TIMELESS</div>
+    <a href="/world" class="home-button">HOME</a>
+</nav>
+
+<main class="puzzle-page">
+
+    <header class="page-header">
+        <div class="small-label">✦ A LITTLE CHALLENGE FOR DEEPU ✦</div>
+
+        <h1>ROYAL MEMORY PUZZLE</h1>
+
+        <div class="gold-line"></div>
+
+        <p>
+            Every picture holds a beautiful memory.
+            Put the pieces together and reveal the moment.
+        </p>
+    </header>
+
+    <section class="puzzle-card">
+
+        <div class="puzzle-top">
+            <span>♛</span>
+            <h2>ONE MEMORY · NINE PIECES</h2>
+            <span>♛</span>
+        </div>
+
+        <div class="puzzle-info">
+            <div class="info-box">
+                <span class="info-label">MOVES</span>
+                <strong id="moveCounter">0</strong>
+            </div>
+
+            <div class="info-box">
+                <span class="info-label">PUZZLE</span>
+                <strong>3 × 3</strong>
+            </div>
+        </div>
+
+        <div id="puzzleBoard" class="puzzle-board">
+            <div class="loading-message">Preparing your memory...</div>
+        </div>
+
+        <p id="puzzleMessage" class="puzzle-message">
+            Deepu, arrange all nine pieces to reveal the picture.
+        </p>
+
+        <div class="puzzle-buttons">
+            <button id="shuffleButton" class="royal-button">
+                ↻ SHUFFLE AGAIN
+            </button>
+        </div>
+
+        <div id="completionMessage" class="completion-message">
+            <div class="completion-icon">✦</div>
+            <h2>BEAUTIFUL MEMORY!</h2>
+            <p>You brought every little piece together, Deepu.</p>
+            <a href="/deepika" class="return-button">BACK TO YOUR WORLD →</a>
+        </div>
+
+    </section>
+
+    <footer>
+        MADE WITH CARE FOR DEEPIKA ✦
+        <p>Some memories are worth putting together.</p>
+    </footer>
+
+</main>
+
+<script src="{{ url_for('static', filename='js/deepika_puzzle.js') }}"></script>
+
+</body>
+</html>

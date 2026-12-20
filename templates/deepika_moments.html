@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TIMELESS | Beautiful Moments</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/deepika_moments.css') }}">
+
+</head>
+
+<body>
+
+<div class="background-glow glow-one"></div>
+<div class="background-glow glow-two"></div>
+<div id="particles"></div>
+
+<!-- NAVIGATION -->
+
+<nav class="moments-nav">
+
+    <a href="/deepika">← BACK TO DEEPIKA'S WORLD</a>
+
+    <div class="nav-logo">TIMELESS</div>
+
+    <a href="/">HOME</a>
+
+</nav>
+
+
+<!-- HERO -->
+
+<header class="moments-hero">
+
+    <div class="hero-symbol">✦</div>
+
+    <p class="hero-label">A LITTLE BOOK OF MEMORIES</p>
+
+    <h1>BEAUTIFUL <span>MOMENTS</span></h1>
+
+    <div class="gold-divider"></div>
+
+    <p class="hero-message">
+        Deepu, every beautiful moment deserves to be remembered.
+        <br>
+        So here is a little book dedicated to those moments.
+    </p>
+
+</header>
+
+
+<!-- MEMORY BOOK -->
+
+<main class="moments-container">
+
+    <div class="book-heading">
+        <span>✧</span>
+        <h2>THE MEMORY BOOK</h2>
+        <span>✧</span>
+    </div>
+
+    <p class="book-subtitle">
+        Turn the pages and enjoy the little surprises.
+    </p>
+
+
+    <section class="memory-book" id="memoryBook">
+
+        <div class="book-loading" id="bookLoading">
+            <div class="loading-ring"></div>
+            <p>PREPARING YOUR MEMORY BOOK...</p>
+        </div>
+
+        <div class="book-empty" id="bookEmpty" hidden>
+
+            <div class="empty-symbol">📖</div>
+
+            <h2>YOUR STORY IS WAITING</h2>
+
+            <p>
+                This little book is waiting for your beautiful photos.
+                <br>
+                Your memories will make every page special.
+            </p>
+
+            <span>CREATED WITH CARE FOR DEEPIKA</span>
+
+        </div>
+
+        <div class="book-content" id="bookContent" hidden>
+
+            <div class="book-page">
+
+                <div class="page-number" id="pageNumber">
+                    MEMORY 01
+                </div>
+
+                <div class="memory-photo-frame">
+
+                    <img
+                        src=""
+                        alt="Beautiful memory"
+                        id="memoryImage"
+                    >
+
+                </div>
+
+                <div class="memory-caption">
+
+                    <div class="caption-decoration">✦</div>
+
+                    <h2 id="memoryTitle">A BEAUTIFUL MOMENT</h2>
+
+                    <p id="memoryDescription">
+                        Some moments deserve a special place in our memories.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="book-controls">
+
+                <button id="previousMemory" class="book-button">
+                    ❮ PREVIOUS
+                </button>
+
+                <span id="memoryCounter">01 / 01</span>
+
+                <button id="nextMemory" class="book-button">
+                    NEXT ❯
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FINAL MESSAGE -->
+
+    <section class="moments-ending" id="momentsEnding" hidden>
+
+        <div class="ending-decoration">✦ ✧ ✦</div>
+
+        <h2>AND THAT'S THE BEAUTY OF MEMORIES...</h2>
+
+        <p>
+            Deepu, may life give you countless reasons to smile,
+            <br>
+            wonderful people to share moments with,
+            <br>
+            and memories worth keeping forever.
+        </p>
+
+        <div class="ending-signature">
+            WITH CARE, FOR DEEPIKA
+        </div>
+
+        <button id="restartBook" class="restart-button">
+            ↻ READ AGAIN
+        </button>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="moments-footer">
+    TIMELESS <span>✦</span> SOME MOMENTS LAST FOREVER
+</footer>
+
+
+<script src="{{ url_for('static', filename='js/deepika_moments.js') }}"></script>
+
+</body>
+</html>

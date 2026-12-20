@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TIMELESS | Cinematic Memories</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/deepika_cinematic.css') }}">
+</head>
+
+<body>
+
+    <div class="background-glow"></div>
+    <div id="particles"></div>
+
+    <nav class="top-navigation">
+        <a href="/deepika" class="back-button">
+            ← BACK TO DEEPIKA'S WORLD
+        </a>
+
+        <div class="nav-logo">TIMELESS</div>
+
+        <a href="/world" class="home-button">HOME</a>
+    </nav>
+
+    <main class="cinematic-container">
+
+        <header class="cinematic-hero">
+
+            <div class="hero-decoration">✦ &nbsp; ✧ &nbsp; ✦</div>
+
+            <div class="small-label">
+                A CINEMATIC JOURNEY THROUGH MEMORIES
+            </div>
+
+            <h1>
+                MOMENTS <span>IN MOTION</span>
+            </h1>
+
+            <div class="gold-line"></div>
+
+            <p class="cinematic-description">
+                Some moments deserve more than a photograph.
+                They deserve their own little story.
+            </p>
+
+            <div class="cinematic-subtitle">
+                CREATED WITH CARE FOR YOU, DEEPU.
+            </div>
+
+        </header>
+
+        <section class="cinema-screen">
+
+            <div class="cinema-frame">
+
+                <div class="cinema-top-line"></div>
+
+                <div class="cinema-content">
+
+                    <div class="cinema-symbol">✧</div>
+
+                    <h2>YOUR STORY</h2>
+
+                    <p>
+                        Every picture holds a moment.
+                        Every moment holds a memory.
+                    </p>
+
+                    <div class="cinema-divider"></div>
+
+                    <button id="startCinematic">
+                        BEGIN THE JOURNEY ✦
+                    </button>
+
+                </div>
+
+                <div class="cinema-bottom-line"></div>
+
+            </div>
+
+            <div id="cinematicViewer" class="cinematic-viewer" hidden>
+
+                <div class="cinematic-photo-wrapper">
+                    <img id="cinematicPhoto" src="" alt="A beautiful memory">
+                </div>
+
+                <div class="cinematic-caption">
+                    <span id="photoNumber">MEMORY 01</span>
+
+                    <h2 id="photoTitle">
+                        A BEAUTIFUL MOMENT
+                    </h2>
+
+                    <p id="photoDescription">
+                        Some memories stay special forever.
+                    </p>
+                </div>
+
+                <div class="cinematic-controls">
+                    <button id="previousMemory">❮ PREVIOUS</button>
+                    <button id="nextMemory">NEXT MEMORY ❯</button>
+                </div>
+
+                <button id="restartCinematic" class="restart-button">
+                    ↻ WATCH AGAIN
+                </button>
+
+            </div>
+
+            <div id="cinematicEmpty" class="cinematic-empty" hidden>
+
+                <div class="empty-symbol">✧</div>
+
+                <h2>YOUR STORY IS WAITING</h2>
+
+                <p>
+                    Deepu, this cinematic space is waiting
+                    for your beautiful photographs.
+
+                    <br><br>
+
+                    One day, each picture will bring
+                    a special moment to life.
+                </p>
+
+                <div class="empty-decoration">
+                    ✦ &nbsp; ✧ &nbsp; ✦
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer class="cinematic-footer">
+
+            <div class="footer-line"></div>
+
+            <p>TIMELESS</p>
+
+            <span>
+                EVERY MOMENT HAS A STORY.
+            </span>
+
+        </footer>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='js/deepika_cinematic.js') }}"></script>
+
+</body>
+</html>

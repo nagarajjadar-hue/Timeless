@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TIMELESS | Floating Memories</title>
+
+<link rel="stylesheet"
+      href="{{ url_for('static', filename='css/deepika_floating.css') }}">
+
+</head>
+
+<body>
+
+<div class="background-glow"></div>
+<div id="particles"></div>
+
+<nav class="top-navigation">
+    <a href="/deepika" class="back-button">← BACK TO DEEPIKA'S WORLD</a>
+    <div class="nav-logo">TIMELESS</div>
+    <a href="/world" class="home-button">HOME</a>
+</nav>
+
+<header class="floating-hero">
+
+    <div class="hero-decoration">✦ &nbsp; ✧ &nbsp; ✦</div>
+
+    <div class="small-label">A SKY FULL OF BEAUTIFUL MOMENTS</div>
+
+    <h1>FLOATING <span>MEMORIES</span></h1>
+
+    <div class="gold-line"></div>
+
+    <p>
+        Some moments are too beautiful to stay still.
+        Let your memories float freely.
+    </p>
+
+    <div class="hero-caption">
+        A LITTLE SKY CREATED FOR YOU, DEEPU.
+    </div>
+
+</header>
+
+<main class="floating-container">
+
+    <div class="memory-sky" id="memorySky">
+
+        <div class="sky-glow"></div>
+
+        <div class="floating-empty" id="floatingEmpty" hidden>
+            <div class="empty-icon">✧</div>
+            <h2>YOUR MEMORIES ARE WAITING</h2>
+            <p>
+                Deepu, imagine a sky filled with your
+                favourite photographs.
+
+                <br><br>
+
+                This little world is waiting for those
+                beautiful moments to arrive.
+            </p>
+            <div class="empty-decoration">✦ &nbsp; ✧ &nbsp; ✦</div>
+        </div>
+
+    </div>
+
+    <div class="floating-instruction" id="floatingInstruction">
+        CLICK A MEMORY TO EXPLORE IT
+    </div>
+
+    <div class="memory-count" id="memoryCount">
+        YOUR FLOATING COLLECTION
+    </div>
+
+</main>
+
+<div class="photo-viewer" id="photoViewer" hidden>
+
+    <button class="close-viewer" id="closeViewer">✕</button>
+
+    <div class="viewer-content">
+        <img id="viewerImage" src="" alt="Deepika's memory">
+        <p>A MOMENT WORTH REMEMBERING</p>
+    </div>
+
+</div>
+
+<footer class="floating-footer">
+
+    <div class="footer-line"></div>
+
+    <h3>TIMELESS</h3>
+
+    <p>SOME MEMORIES DESERVE TO FLOAT FOREVER.</p>
+
+</footer>
+
+<script src="{{ url_for('static', filename='js/deepika_floating.js') }}"></script>
+
+</body>
+</html>

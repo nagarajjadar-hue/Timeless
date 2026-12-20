@@ -1,0 +1,336 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top, #34204d, transparent 45%),
+        linear-gradient(135deg, #090710, #160d22, #08070d);
+    color: #f7e8d0;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+.particles {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.particle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: #d9ad75;
+    border-radius: 50%;
+    box-shadow: 0 0 12px #d9ad75;
+    animation: floatParticle linear infinite;
+    opacity: 0.5;
+}
+
+@keyframes floatParticle {
+    from {
+        transform: translateY(110vh);
+        opacity: 0;
+    }
+    20% {
+        opacity: 0.7;
+    }
+    to {
+        transform: translateY(-10vh);
+        opacity: 0;
+    }
+}
+
+.back-button {
+    position: relative;
+    z-index: 2;
+    display: inline-block;
+    margin: 25px;
+    padding: 11px 20px;
+    color: #dfbb8c;
+    text-decoration: none;
+    border: 1px solid rgba(223, 187, 140, 0.4);
+    border-radius: 30px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    background: #d9ad75;
+    color: #120d18;
+}
+
+.game-container {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 750px;
+    margin: 20px auto 60px;
+    padding: 20px;
+    text-align: center;
+}
+
+.game-header {
+    margin-bottom: 30px;
+}
+
+.eyebrow {
+    color: #d9ad75;
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+.game-header h1 {
+    margin: 15px 0;
+    font-family: 'Cinzel', serif;
+    font-size: clamp(32px, 7vw, 52px);
+    letter-spacing: 3px;
+    color: #fff0dc;
+}
+
+.game-header h1 span {
+    color: #d9ad75;
+}
+
+.game-header p {
+    color: #b9a9c7;
+    font-size: 13px;
+}
+
+.game-info {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.info-card {
+    width: 125px;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.045);
+    border: 1px solid rgba(217, 173, 117, 0.25);
+    border-radius: 14px;
+    backdrop-filter: blur(10px);
+}
+
+.info-card span,
+.win-stats span {
+    display: block;
+    color: #b9a9c7;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.info-card strong {
+    display: block;
+    margin-top: 5px;
+    color: #e7c18e;
+    font-size: 23px;
+}
+
+.puzzle-section {
+    padding: 25px 15px;
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(217, 173, 117, 0.2);
+    border-radius: 22px;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.35);
+}
+
+.puzzle-message {
+    margin-bottom: 20px;
+    color: #d7c4ad;
+    font-size: 12px;
+}
+
+.puzzle-board {
+    width: min(100%, 390px);
+    aspect-ratio: 1;
+    margin: auto;
+    padding: 7px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 5px;
+    background: #2b1c38;
+    border: 2px solid #bd9668;
+    border-radius: 13px;
+    box-shadow: 0 0 30px rgba(217, 173, 117, 0.12);
+}
+
+.puzzle-piece {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    border: 1px solid rgba(217, 173, 117, 0.45);
+    border-radius: 7px;
+    background: linear-gradient(145deg, #49305e, #21142e);
+    color: #e6c18f;
+    font-family: 'Cinzel', serif;
+    font-size: clamp(20px, 5vw, 36px);
+    cursor: pointer;
+    user-select: none;
+    touch-action: manipulation;
+    transition: transform 0.2s, border 0.2s, background 0.2s;
+}
+
+.puzzle-piece:hover {
+    background: linear-gradient(145deg, #634579, #30203e);
+    border-color: #e8c18d;
+}
+
+.puzzle-piece.selected {
+    border: 3px solid #f2d19e;
+    background: linear-gradient(145deg, #795638, #48301f);
+    transform: scale(0.94);
+}
+
+.puzzle-piece.dragging {
+    opacity: 0.45;
+}
+
+.puzzle-piece.drag-over {
+    border: 3px solid #f2d19e;
+}
+
+.game-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.game-buttons button,
+.win-card button {
+    padding: 13px 23px;
+    border: 1px solid #d9ad75;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #d9ad75, #a87949);
+    color: #170f1c;
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.game-buttons button:hover,
+.win-card button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 25px rgba(217, 173, 117, 0.25);
+}
+
+.game-buttons button:last-child {
+    background: transparent;
+    color: #e6c18f;
+}
+
+.win-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(5, 3, 9, 0.88);
+    backdrop-filter: blur(12px);
+}
+
+.win-overlay.show {
+    display: flex;
+    animation: reveal 0.5s ease;
+}
+
+@keyframes reveal {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.win-card {
+    width: 100%;
+    max-width: 420px;
+    padding: 35px 25px;
+    background: linear-gradient(145deg, #281936, #100b18);
+    border: 1px solid #bd9668;
+    border-radius: 22px;
+    box-shadow: 0 0 50px rgba(217, 173, 117, 0.15);
+}
+
+.trophy {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.win-card h2 {
+    font-family: 'Cinzel', serif;
+    color: #e6c18f;
+    font-size: 25px;
+}
+
+.win-card p {
+    margin: 15px 0 25px;
+    color: #c7b7d1;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.win-stats {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-bottom: 25px;
+}
+
+.win-stats strong {
+    display: block;
+    margin-top: 8px;
+    color: #e6c18f;
+    font-size: 22px;
+}
+
+.menu-link {
+    display: block;
+    margin-top: 20px;
+    color: #d9ad75;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+@media (max-width: 480px) {
+    .game-container {
+        padding: 12px;
+    }
+
+    .puzzle-section {
+        padding: 20px 10px;
+    }
+
+    .game-info {
+        gap: 10px;
+    }
+
+    .info-card {
+        width: 110px;
+    }
+
+    .back-button {
+        margin: 15px;
+    }
+}

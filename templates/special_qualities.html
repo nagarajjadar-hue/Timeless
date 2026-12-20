@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>10 Things That Make You Special | TIMELESS</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/special_qualities.css') }}">
+</head>
+
+<body>
+
+    <div class="particles" id="particles"></div>
+
+    <a href="/special" class="back-button">← BACK TO SPECIAL CORNER</a>
+
+    <main class="container">
+
+        <header class="hero">
+
+            <div class="eyebrow">A LITTLE REMINDER FOR YOU</div>
+
+            <h1>10 THINGS THAT MAKE <span>YOU SPECIAL</span></h1>
+
+            <p>
+                Deepu, there are so many beautiful things worth appreciating.
+                Here are ten little reminders.
+            </p>
+
+            <div class="progress-wrapper">
+
+                <div class="progress-text">
+                    <span>YOUR SPECIAL MOMENTS</span>
+                    <strong id="progressCount">0 / 10</strong>
+                </div>
+
+                <div class="progress-track">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <section class="qualities-grid" id="qualitiesGrid">
+
+            <button class="quality-card" data-index="0">
+                <span class="card-number">01</span>
+                <span class="card-icon">🌷</span>
+                <span class="card-title">A LITTLE SURPRISE</span>
+                <span class="card-action">TAP TO REVEAL ✦</span>
+            </button>
+
+            <button class="quality-card" data-index="1">
+                <span class="card-number">02</span>
+                <span class="card-icon">✨</span>
+                <span class="card-title">A LITTLE SURPRISE</span>
+                <span class="card-action">TAP TO REVEAL ✦</span>
+            </button>
+
+            <button class="quality-card" data-index="2">
+                <span class="card-number">03</span>
+                <span class="card-icon">💫</span>
+                <span class="card-title">A LITTLE SURPRISE</span>
+                <span class="card-action">TAP TO REVEAL ✦</span>
+            </button>
+
+            <button class="quality-card" data-index="3">
+                <span class="card-number">04</span>
+                <span class="card-icon">🌸</span>
+                <span class="card-title">A LITTLE SURPRISE</span>
+                <span class="card-action">TAP TO REVEAL ✦</span>
+            </button>
+
+            <button class="quality-card" data-index="4">
+                <span class="card-number">05</span>
+                <span class="card-icon">⭐</span>
+                <span class="card-title">A LITTLE SURPRISE</span>
+                <span class="card-action">TAP TO REVEAL ✦</span>
+            </button>
+
+            <button class="quality-card" data-index="5">
+                <span class="card-number">06</span>
+                <span class="card-icon">🦋</span>
+                <span class="card-title">A LITTLE SURPRISE</span>
+                <span class="card-action">TAP TO REVEAL ✦</span>
+            </button>
+
+            <button class="quality-card" data-index="6">
+                <span class="card-number">07</span>
+                <span class="card-icon">🌙</span>
+                <span class="card-title">A LITTLE SURPRISE</span>
+                <span class="card-action">TAP TO REVEAL ✦</span>
+            </button>
+
+            <button class="quality-card" data-index="7">
+                <span class="card-number">08</span>
+                <span class="card-icon">💎</span>
+                <span class="card-title">A LITTLE SURPRISE</span>
+                <span class="card-action">TAP TO REVEAL ✦</span>
+            </button>
+
+            <button class="quality-card" data-index="8">
+                <span class="card-number">09</span>
+                <span class="card-icon">🌻</span>
+                <span class="card-title">A LITTLE SURPRISE</span>
+                <span class="card-action">TAP TO REVEAL ✦</span>
+            </button>
+
+            <button class="quality-card" data-index="9">
+                <span class="card-number">10</span>
+                <span class="card-icon">👑</span>
+                <span class="card-title">A LITTLE SURPRISE</span>
+                <span class="card-action">TAP TO REVEAL ✦</span>
+            </button>
+
+        </section>
+
+
+        <section class="completion-message" id="completionMessage">
+
+            <div class="completion-symbol">✦</div>
+
+            <div class="completion-label">A LITTLE SOMETHING TO REMEMBER</div>
+
+            <h2>Never Forget How <span>Special You Are, Deepu!</span></h2>
+
+            <p>
+                These ten reminders are just a small celebration
+                of the wonderful person you are.
+                Keep being yourself and keep shining.
+            </p>
+
+            <button id="restartButton" class="restart-button">
+                ↻ DISCOVER AGAIN
+            </button>
+
+        </section>
+
+
+        <footer>
+            TIMELESS <span>✦</span> A FRIENDSHIP CELEBRATION
+        </footer>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='js/special_qualities.js') }}"></script>
+
+</body>
+</html>

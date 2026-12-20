@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friendship Appreciation | TIMELESS</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/special_appreciation.css') }}">
+</head>
+
+<body>
+
+    <div class="background-glow"></div>
+    <div class="particles" id="particles"></div>
+
+    <header class="page-header">
+        <a href="/special" class="back-button">← SPECIAL CORNER</a>
+        <span class="header-title">TIMELESS ✦</span>
+    </header>
+
+    <main class="appreciation-container">
+
+        <section class="hero-section">
+
+            <div class="hero-symbol">♡</div>
+
+            <p class="eyebrow">A LITTLE APPRECIATION</p>
+
+            <h1>FRIENDSHIP<br><span>APPRECIATION</span></h1>
+
+            <p class="hero-description">
+                Some people make ordinary moments a little more meaningful.
+                This little space is a reminder to appreciate the beauty of friendship.
+            </p>
+
+            <button class="begin-button" id="beginButton">
+                EXPLORE APPRECIATION ✦
+            </button>
+
+        </section>
+
+
+        <section class="appreciation-section" id="appreciationSection">
+
+            <div class="section-heading">
+                <span>✦ SIX LITTLE REMINDERS ✦</span>
+                <h2>A FRIENDSHIP WORTH APPRECIATING</h2>
+                <p>Tap each card to discover its message.</p>
+            </div>
+
+
+            <div class="appreciation-grid">
+
+                <button class="appreciation-card" data-index="0">
+                    <span class="card-icon">🌷</span>
+                    <span class="card-number">01</span>
+                    <span class="card-title">THE VALUE OF FRIENDSHIP</span>
+                    <span class="card-message">TAP TO REVEAL ✦</span>
+                </button>
+
+                <button class="appreciation-card" data-index="1">
+                    <span class="card-icon">✨</span>
+                    <span class="card-number">02</span>
+                    <span class="card-title">SMALL MOMENTS</span>
+                    <span class="card-message">TAP TO REVEAL ✦</span>
+                </button>
+
+                <button class="appreciation-card" data-index="2">
+                    <span class="card-icon">💫</span>
+                    <span class="card-number">03</span>
+                    <span class="card-title">MUTUAL RESPECT</span>
+                    <span class="card-message">TAP TO REVEAL ✦</span>
+                </button>
+
+                <button class="appreciation-card" data-index="3">
+                    <span class="card-icon">🦋</span>
+                    <span class="card-number">04</span>
+                    <span class="card-title">BEING YOURSELF</span>
+                    <span class="card-message">TAP TO REVEAL ✦</span>
+                </button>
+
+                <button class="appreciation-card" data-index="4">
+                    <span class="card-icon">🌙</span>
+                    <span class="card-number">05</span>
+                    <span class="card-title">GROWING TOGETHER</span>
+                    <span class="card-message">TAP TO REVEAL ✦</span>
+                </button>
+
+                <button class="appreciation-card" data-index="5">
+                    <span class="card-icon">👑</span>
+                    <span class="card-number">06</span>
+                    <span class="card-title">A GENUINE FRIEND</span>
+                    <span class="card-message">TAP TO REVEAL ✦</span>
+                </button>
+
+            </div>
+
+
+            <div class="progress-area">
+
+                <p>APPRECIATION DISCOVERED</p>
+
+                <div class="progress-track">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+
+                <span id="progressCount">0 / 6</span>
+
+            </div>
+
+
+            <div class="final-message" id="finalMessage">
+
+                <div class="final-symbol">✦</div>
+
+                <p class="final-eyebrow">A LITTLE MESSAGE FOR YOU</p>
+
+                <h2>THANK YOU, DEEPU</h2>
+
+                <p>
+                    Friendship is not about being perfect or having every moment
+                    figured out. It is about kindness, understanding, respect
+                    and appreciating one another.
+
+                    <br><br>
+
+                    May your life always be filled with genuine people,
+                    beautiful opportunities, peaceful days and countless
+                    reasons to smile.
+
+                    <br><br>
+
+                    Keep being yourself. You deserve all the good things
+                    life has to offer.
+                </p>
+
+                <button id="replayButton" class="replay-button">
+                    EXPERIENCE AGAIN ↻
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>TIMELESS ✦ MADE WITH CARE FOR DEEPIKA</p>
+    </footer>
+
+
+    <script src="{{ url_for('static', filename='js/special_appreciation.js') }}"></script>
+
+</body>
+</html>

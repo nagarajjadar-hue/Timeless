@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Quiz | TIMELESS</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/game_quiz.css') }}">
+</head>
+<body>
+
+<div class="background-glow"></div>
+<div class="particles" id="particles"></div>
+
+<header>
+    <a href="/games" class="back-button">← Back to Games</a>
+    <div class="brand">TIMELESS</div>
+</header>
+
+<main class="quiz-container">
+
+    <section class="intro-section" id="introSection">
+        <div class="eyebrow">THE MEMORY CHALLENGE</div>
+        <h1>PHOTO <span>QUIZ</span></h1>
+        <p>How well do you remember these beautiful moments?</p>
+
+        <div class="quiz-icon">📸</div>
+
+        <div class="intro-card">
+            <h2>Ready for the challenge?</h2>
+            <p>Look carefully, think wisely and test your memory!</p>
+
+            <div class="quiz-info">
+                <div>
+                    <span>🎯</span>
+                    <strong>10</strong>
+                    <small>Questions</small>
+                </div>
+                <div>
+                    <span>⏳</span>
+                    <strong>Unlimited</strong>
+                    <small>Time</small>
+                </div>
+                <div>
+                    <span>🏆</span>
+                    <strong>100</strong>
+                    <small>Max Points</small>
+                </div>
+            </div>
+
+            <button class="start-button" id="startButton">
+                START QUIZ →
+            </button>
+        </div>
+    </section>
+
+    <section class="quiz-section hidden" id="quizSection">
+
+        <div class="quiz-top">
+            <span id="questionNumber">QUESTION 1 / 10</span>
+            <span id="scoreDisplay">SCORE: 0</span>
+        </div>
+
+        <div class="progress-track">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <div class="question-card">
+            <div class="photo-frame" id="photoFrame">
+                <div class="photo-placeholder">
+                    <span>📷</span>
+                    <h3>Your Memories Will Appear Here</h3>
+                    <p>Add Deepika's photos to unlock the photo quiz.</p>
+                </div>
+            </div>
+
+            <h2 id="questionText">What do you remember about this moment?</h2>
+
+            <div class="options-grid" id="optionsGrid"></div>
+
+            <div class="feedback" id="feedback"></div>
+
+            <button class="next-button hidden" id="nextButton">
+                NEXT QUESTION →
+            </button>
+        </div>
+
+    </section>
+
+    <section class="result-section hidden" id="resultSection">
+        <div class="result-icon" id="resultIcon">🏆</div>
+        <div class="eyebrow">QUIZ COMPLETED</div>
+        <h1>WELL <span>PLAYED!</span></h1>
+
+        <div class="result-card">
+            <p>Your final score</p>
+            <div class="final-score" id="finalScore">0 / 100</div>
+            <h2 id="resultMessage">Amazing effort!</h2>
+            <p id="resultDescription">Every memory makes this journey special.</p>
+
+            <button class="start-button" id="restartButton">
+                PLAY AGAIN ↻
+            </button>
+        </div>
+
+        <a href="/games" class="home-link">← Back to Games Zone</a>
+    </section>
+
+</main>
+
+<footer>
+    <p>TIMELESS · SOME MEMORIES ARE TOO BEAUTIFUL TO BE FORGOTTEN</p>
+</footer>
+
+<script src="{{ url_for('static', filename='js/game_quiz.js') }}"></script>
+
+</body>
+</html>

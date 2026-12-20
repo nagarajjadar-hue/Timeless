@@ -1,0 +1,370 @@
+/* ==========================================
+   TIMELESS - SURPRISE PAGE
+   PREMIUM MIDNIGHT PURPLE & ROYAL GOLD
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0b0714, #1c102b, #10091b);
+    color: #f5e8c8;
+    font-family: "Times New Roman", serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px 15px;
+    overflow-x: hidden;
+}
+
+/* BACKGROUND GLOW */
+
+.background-glow {
+    position: fixed;
+    width: 600px;
+    height: 600px;
+
+    background: radial-gradient(
+        circle,
+        rgba(175, 116, 220, 0.18),
+        transparent 70%
+    );
+
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* FLOATING PARTICLES */
+
+#particles,
+.sparkle-container {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.particle {
+    position: absolute;
+    bottom: -10px;
+
+    background: #e7c27e;
+    border-radius: 50%;
+
+    box-shadow: 0 0 12px #e7c27e;
+
+    animation: floatParticle linear forwards;
+}
+
+@keyframes floatParticle {
+    from {
+        transform: translateY(0);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 1;
+    }
+
+    to {
+        transform: translateY(-110vh);
+        opacity: 0;
+    }
+}
+
+/* MAIN CONTAINER */
+
+.surprise-container {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    max-width: 700px;
+
+    text-align: center;
+    padding: 35px 20px;
+}
+
+/* CELEBRATION ICON */
+
+.celebration-icon {
+    font-size: 55px;
+    margin-bottom: 20px;
+
+    animation: celebrationFloat 3s ease-in-out infinite;
+}
+
+@keyframes celebrationFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(-5deg);
+    }
+
+    50% {
+        transform: translateY(-12px) rotate(5deg);
+    }
+}
+
+/* SMALL LABEL */
+
+.small-label {
+    color: #d8b46a;
+
+    font-size: 11px;
+    letter-spacing: 4px;
+
+    margin-bottom: 15px;
+}
+
+/* MAIN TITLE */
+
+.title {
+    font-size: clamp(42px, 8vw, 70px);
+
+    letter-spacing: 8px;
+
+    color: #f5dfaa;
+
+    text-shadow:
+        0 0 15px rgba(216, 180, 106, 0.3),
+        0 0 35px rgba(216, 180, 106, 0.15);
+
+    animation: titleReveal 1.2s ease forwards;
+}
+
+@keyframes titleReveal {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* GOLD LINE */
+
+.gold-line {
+    width: 100px;
+    height: 2px;
+
+    margin: 22px auto;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #d8b46a,
+        transparent
+    );
+}
+
+/* NAME */
+
+.her-name {
+    font-size: clamp(28px, 6vw, 42px);
+
+    letter-spacing: 6px;
+
+    color: #f5dfaa;
+
+    margin-top: 10px;
+}
+
+.nickname {
+    font-size: 12px;
+
+    color: #c8b9d8;
+
+    letter-spacing: 4px;
+
+    margin-top: 12px;
+}
+
+/* SURPRISE CARD */
+
+.surprise-card {
+    position: relative;
+
+    margin: 35px auto;
+
+    max-width: 540px;
+
+    padding: 40px 30px;
+
+    background: rgba(255, 255, 255, 0.035);
+
+    border: 1px solid rgba(216, 180, 106, 0.35);
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 0 30px rgba(216, 180, 106, 0.06),
+        0 20px 60px rgba(0, 0, 0, 0.25);
+
+    backdrop-filter: blur(12px);
+
+    animation: cardReveal 1.5s ease;
+}
+
+@keyframes cardReveal {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.surprise-card h3 {
+    font-size: 16px;
+
+    letter-spacing: 3px;
+
+    color: #e7c27e;
+
+    margin: 20px 0 25px;
+}
+
+/* CARD DECORATION */
+
+.card-decoration {
+    color: #d8b46a;
+
+    letter-spacing: 12px;
+
+    font-size: 20px;
+}
+
+/* MESSAGE */
+
+.surprise-message {
+    color: #e4d8ee;
+
+    font-size: 17px;
+
+    line-height: 2;
+
+    margin-bottom: 25px;
+}
+
+/* QUOTE */
+
+.memory-quote {
+    color: #e7c27e;
+
+    font-size: 16px;
+
+    font-style: italic;
+
+    line-height: 1.7;
+
+    padding: 15px 10px;
+
+    border-top: 1px solid rgba(216, 180, 106, 0.2);
+    border-bottom: 1px solid rgba(216, 180, 106, 0.2);
+}
+
+/* CONTINUE BUTTON */
+
+#surpriseButton {
+    padding: 16px 35px;
+
+    background: linear-gradient(
+        135deg,
+        #c79d50,
+        #f5dfaa,
+        #c79d50
+    );
+
+    border: none;
+
+    border-radius: 35px;
+
+    color: #21142b;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    cursor: pointer;
+
+    box-shadow: 0 0 25px rgba(216, 180, 106, 0.2);
+
+    transition: all 0.35s ease;
+}
+
+#surpriseButton:hover {
+    transform: translateY(-4px) scale(1.04);
+
+    box-shadow: 0 0 35px rgba(216, 180, 106, 0.45);
+}
+
+#surpriseButton:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+/* BOTTOM MESSAGE */
+
+.bottom-message {
+    margin-top: 35px;
+
+    font-size: 11px;
+
+    letter-spacing: 3px;
+
+    color: #bca8d0;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 480px) {
+
+    .surprise-container {
+        padding: 25px 10px;
+    }
+
+    .title {
+        letter-spacing: 5px;
+    }
+
+    .small-label {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .surprise-card {
+        padding: 30px 20px;
+    }
+
+    .surprise-message {
+        font-size: 15px;
+    }
+
+    .memory-quote {
+        font-size: 14px;
+    }
+
+    #surpriseButton {
+        padding: 15px 24px;
+        font-size: 11px;
+    }
+
+}

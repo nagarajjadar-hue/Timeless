@@ -1,0 +1,655 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap');
+
+{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+:root {
+--gold: #d8b46a;
+--light-gold: #f5dfaa;
+--purple: #21132f;
+--dark: #080611;
+--muted: #c2b4cf;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+min-height: 100vh;
+background: linear-gradient(135deg, #080611, #170d26, #090612);
+color: white;
+font-family: 'Poppins', sans-serif;
+overflow-x: hidden;
+}
+
+/* BACKGROUND */
+
+.background-glow {
+position: fixed;
+width: 380px;
+height: 380px;
+border-radius: 50%;
+filter: blur(120px);
+opacity: 0.20;
+pointer-events: none;
+z-index: 0;
+}
+
+.glow-one {
+background: #853eb1;
+top: 5%;
+left: -170px;
+}
+
+.glow-two {
+background: #c18c48;
+right: -170px;
+bottom: 5%;
+}
+
+#particles {
+position: fixed;
+inset: 0;
+pointer-events: none;
+overflow: hidden;
+z-index: 0;
+}
+
+.particle {
+position: absolute;
+background: var(--light-gold);
+border-radius: 50%;
+opacity: 0.55;
+animation: floatParticle linear infinite;
+}
+
+@keyframes floatParticle {
+0% {
+transform: translateY(100vh);
+opacity: 0;
+}
+
+20% {
+    opacity: 0.55;
+}
+
+100% {
+    transform: translateY(-100px);
+    opacity: 0;
+}
+
+}
+
+/* NAVIGATION */
+
+.gang-nav {
+width: 100%;
+padding: 22px 6%;
+display: flex;
+align-items: center;
+justify-content: space-between;
+position: relative;
+z-index: 2;
+}
+
+.gang-nav a {
+text-decoration: none;
+color: var(--light-gold);
+font-size: 10px;
+letter-spacing: 2px;
+transition: 0.3s;
+}
+
+.gang-nav a:hover {
+color: white;
+text-shadow: 0 0 15px var(--gold);
+}
+
+.nav-logo {
+font-family: 'Cinzel', serif;
+font-size: 18px;
+font-weight: 700;
+letter-spacing: 5px;
+color: var(--gold);
+}
+
+/* MAIN CONTAINER */
+
+.gang-container {
+width: 100%;
+max-width: 1250px;
+margin: auto;
+padding: 20px 30px 50px;
+position: relative;
+z-index: 1;
+}
+
+/* HERO */
+
+.gang-hero {
+min-height: 570px;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+text-align: center;
+padding: 65px 15px;
+position: relative;
+}
+
+.hero-decoration {
+color: var(--gold);
+font-size: 23px;
+margin-bottom: 25px;
+letter-spacing: 7px;
+}
+
+.hero-label {
+color: var(--gold);
+font-size: 10px;
+letter-spacing: 5px;
+margin-bottom: 22px;
+}
+
+.gang-hero h1 {
+font-family: 'Cinzel', serif;
+font-size: clamp(43px, 8vw, 82px);
+font-weight: 600;
+letter-spacing: 7px;
+line-height: 1.25;
+color: #fff;
+text-shadow: 0 0 35px rgba(216, 180, 106, 0.15);
+}
+
+.gang-hero h1 span {
+color: var(--light-gold);
+text-shadow: 0 0 35px rgba(216, 180, 106, 0.35);
+}
+
+.gold-line {
+width: 120px;
+height: 2px;
+background: linear-gradient(90deg, transparent, var(--gold), transparent);
+margin: 27px auto;
+}
+
+.hero-message {
+max-width: 650px;
+color: #e1d6e9;
+font-size: 15px;
+line-height: 2;
+}
+
+.hero-submessage {
+color: #ad9abf;
+font-size: 11px;
+letter-spacing: 1px;
+margin-top: 15px;
+}
+
+.scroll-indicator {
+position: absolute;
+bottom: 5px;
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 12px;
+}
+
+.scroll-indicator span {
+color: var(--gold);
+font-size: 9px;
+letter-spacing: 3px;
+}
+
+.scroll-arrow {
+color: var(--light-gold);
+font-size: 23px;
+animation: arrowMove 1.5s infinite;
+}
+
+@keyframes arrowMove {
+0%, 100% {
+transform: translateY(0);
+}
+
+50% {
+    transform: translateY(9px);
+}
+
+}
+
+/* INTRODUCTION */
+
+.gang-introduction {
+max-width: 800px;
+margin: 75px auto 100px;
+padding: 45px 35px;
+text-align: center;
+background: linear-gradient(145deg, rgba(46, 29, 64, 0.72), rgba(13, 9, 23, 0.88));
+border: 1px solid rgba(216, 180, 106, 0.3);
+border-radius: 12px;
+box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.intro-icon {
+font-size: 36px;
+color: var(--gold);
+margin-bottom: 20px;
+}
+
+.gang-introduction h2 {
+font-family: 'Cinzel', serif;
+font-size: 22px;
+color: var(--light-gold);
+letter-spacing: 3px;
+}
+
+.intro-line {
+width: 75px;
+height: 1px;
+background: var(--gold);
+margin: 22px auto;
+}
+
+.gang-introduction p {
+max-width: 650px;
+margin: auto;
+color: var(--muted);
+font-size: 13px;
+line-height: 2.2;
+}
+
+.intro-quote {
+color: var(--gold);
+font-family: 'Cinzel', serif;
+font-size: 13px;
+margin-top: 28px;
+letter-spacing: 1px;
+}
+
+/* EXPERIENCES */
+
+.experiences-section {
+padding: 20px 0 80px;
+}
+
+.section-label {
+color: var(--gold);
+text-align: center;
+font-size: 10px;
+letter-spacing: 4px;
+margin-bottom: 18px;
+}
+
+.experiences-section > h2 {
+text-align: center;
+font-family: 'Cinzel', serif;
+color: var(--light-gold);
+font-size: clamp(23px, 4vw, 34px);
+letter-spacing: 3px;
+}
+
+.section-description {
+text-align: center;
+color: #aa9ab8;
+font-size: 12px;
+margin-top: 15px;
+margin-bottom: 45px;
+}
+
+/* CARDS */
+
+.gang-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 25px;
+}
+
+.gang-card {
+min-height: 255px;
+position: relative;
+overflow: hidden;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+text-align: center;
+padding: 30px 22px;
+text-decoration: none;
+background: linear-gradient(145deg, rgba(48, 30, 66, 0.85), rgba(13, 9, 23, 0.95));
+border: 1px solid rgba(216, 180, 106, 0.27);
+border-radius: 12px;
+transition: transform 0.4s, border-color 0.4s, box-shadow 0.4s;
+}
+
+.gang-card::before {
+content: "";
+position: absolute;
+inset: 0;
+background: radial-gradient(circle at top, rgba(216, 180, 106, 0.13), transparent 65%);
+opacity: 0;
+transition: 0.4s;
+}
+
+.gang-card:hover {
+transform: translateY(-9px);
+border-color: var(--gold);
+box-shadow: 0 15px 45px rgba(0, 0, 0, 0.35), 0 0 25px rgba(216, 180, 106, 0.08);
+}
+
+.gang-card:hover::before {
+opacity: 1;
+}
+
+.card-icon {
+position: relative;
+font-size: 36px;
+margin-bottom: 17px;
+filter: drop-shadow(0 0 12px rgba(216, 180, 106, 0.2));
+}
+
+.card-number {
+position: absolute;
+top: 16px;
+right: 18px;
+color: rgba(216, 180, 106, 0.45);
+font-family: 'Cinzel', serif;
+font-size: 12px;
+}
+
+.gang-card h3 {
+position: relative;
+font-family: 'Cinzel', serif;
+font-size: 14px;
+color: var(--light-gold);
+letter-spacing: 1px;
+margin-bottom: 12px;
+}
+
+.gang-card p {
+position: relative;
+color: #b9acc6;
+font-size: 11px;
+line-height: 1.9;
+min-height: 42px;
+}
+
+.card-explore {
+position: relative;
+color: var(--gold);
+font-size: 9px;
+letter-spacing: 2px;
+margin-top: 19px;
+}
+
+/* ENDING */
+
+.gang-ending {
+max-width: 800px;
+margin: 30px auto 75px;
+text-align: center;
+padding: 60px 30px;
+border-top: 1px solid rgba(216, 180, 106, 0.25);
+border-bottom: 1px solid rgba(216, 180, 106, 0.25);
+}
+
+.ending-decoration {
+color: var(--gold);
+font-size: 23px;
+letter-spacing: 8px;
+margin-bottom: 23px;
+}
+
+.gang-ending h2 {
+font-family: 'Cinzel', serif;
+color: var(--light-gold);
+font-size: clamp(21px, 4vw, 31px);
+letter-spacing: 3px;
+}
+
+.gang-ending p {
+max-width: 600px;
+margin: 22px auto;
+color: #c1b4ce;
+font-size: 12px;
+line-height: 2.2;
+}
+
+.ending-signature {
+color: var(--gold);
+font-size: 9px;
+letter-spacing: 4px;
+margin-top: 25px;
+}
+
+/* FOOTER */
+
+.gang-footer {
+text-align: center;
+padding: 25px 10px;
+color: var(--gold);
+font-family: 'Cinzel', serif;
+font-size: 10px;
+letter-spacing: 3px;
+}
+
+.gang-footer p {
+font-family: 'Poppins', sans-serif;
+color: #9f91ae;
+font-size: 10px;
+letter-spacing: 1px;
+margin-top: 12px;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+.gang-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.gang-hero {
+    min-height: 520px;
+}
+
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+.gang-nav {
+    padding: 18px 4%;
+}
+
+.gang-nav a {
+    font-size: 8px;
+    letter-spacing: 1px;
+}
+
+.nav-logo {
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+.gang-container {
+    padding: 10px 16px 35px;
+}
+
+.gang-hero {
+    min-height: 480px;
+    padding: 50px 5px;
+}
+
+.hero-decoration {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.hero-label {
+    font-size: 8px;
+    letter-spacing: 2px;
+    line-height: 1.8;
+}
+
+.gang-hero h1 {
+    font-size: clamp(36px, 10vw, 55px);
+    letter-spacing: 3px;
+}
+
+.hero-message {
+    font-size: 12px;
+}
+
+.hero-submessage {
+    font-size: 10px;
+    line-height: 1.8;
+}
+
+.scroll-indicator span {
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+.gang-introduction {
+    margin: 45px auto 65px;
+    padding: 35px 20px;
+}
+
+.gang-introduction h2 {
+    font-size: 17px;
+    letter-spacing: 2px;
+}
+
+.gang-introduction p {
+    font-size: 11px;
+    line-height: 2;
+}
+
+.intro-quote {
+    font-size: 11px;
+    line-height: 1.9;
+}
+
+.experiences-section {
+    padding-bottom: 45px;
+}
+
+.section-label {
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+.experiences-section > h2 {
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+.section-description {
+    font-size: 10px;
+    margin-bottom: 28px;
+}
+
+.gang-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.gang-card {
+    min-height: 220px;
+    padding: 22px 10px;
+    border-radius: 9px;
+}
+
+.card-icon {
+    font-size: 29px;
+    margin-bottom: 13px;
+}
+
+.card-number {
+    top: 10px;
+    right: 11px;
+    font-size: 9px;
+}
+
+.gang-card h3 {
+    font-size: 10px;
+    line-height: 1.7;
+    letter-spacing: 0.5px;
+}
+
+.gang-card p {
+    font-size: 9px;
+    line-height: 1.8;
+}
+
+.card-explore {
+    font-size: 8px;
+    margin-top: 13px;
+}
+
+.gang-ending {
+    margin: 20px auto 45px;
+    padding: 45px 12px;
+}
+
+.gang-ending h2 {
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+.gang-ending p {
+    font-size: 10px;
+    line-height: 2;
+}
+
+.ending-signature {
+    font-size: 8px;
+    letter-spacing: 2px;
+    line-height: 2;
+}
+
+.gang-footer {
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.gang-footer p {
+    font-size: 9px;
+}
+
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+
+.gang-nav a {
+    font-size: 7px;
+}
+
+.nav-logo {
+    font-size: 11px;
+}
+
+.gang-grid {
+    gap: 9px;
+}
+
+.gang-card {
+    min-height: 210px;
+    padding: 18px 8px;
+}
+
+.gang-card h3 {
+    font-size: 9px;
+}
+
+}

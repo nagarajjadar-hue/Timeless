@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scratch Surprise | TIMELESS</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/game_scratch.css') }}">
+</head>
+
+<body>
+
+    <div class="background-glow"></div>
+    <div id="particles"></div>
+
+    <header class="game-header">
+        <a href="/games" class="back-button">← Back to Games</a>
+        <div class="brand">TIMELESS</div>
+        <div class="header-label">GAME 07</div>
+    </header>
+
+    <main class="game-container">
+
+        <section class="intro-section" id="introSection">
+
+            <div class="gift-icon">🎁</div>
+
+            <p class="eyebrow">A LITTLE SURPRISE AWAITS</p>
+
+            <h1>Scratch <span>Surprise</span></h1>
+
+            <p class="intro-description">
+                A special little message is hidden beneath this golden layer.
+                Scratch it gently and discover your surprise!
+            </p>
+
+            <div class="gift-details">
+                <div>
+                    <span>✨</span>
+                    <strong>One Mystery Gift</strong>
+                </div>
+
+                <div>
+                    <span>🎨</span>
+                    <strong>Scratch To Reveal</strong>
+                </div>
+
+                <div>
+                    <span>💝</span>
+                    <strong>A Special Message</strong>
+                </div>
+            </div>
+
+            <button class="primary-button" id="startButton">
+                OPEN MY GIFT →
+            </button>
+
+        </section>
+
+
+        <section class="scratch-section hidden" id="scratchSection">
+
+            <p class="eyebrow">YOUR LITTLE SURPRISE</p>
+
+            <h1>Something <span>Special!</span></h1>
+
+            <p class="scratch-instruction">
+                Use your finger or mouse to scratch the golden surface.
+            </p>
+
+            <div class="scratch-card-wrapper">
+
+                <div class="scratch-card">
+
+                    <div class="surprise-content" id="surpriseContent">
+
+                        <div class="surprise-symbol">🌸</div>
+
+                        <p class="surprise-label">A MESSAGE FOR YOU</p>
+
+                        <h2>Keep Smiling,<br>Deepika!</h2>
+
+                        <p class="surprise-message">
+                            May your days be filled with happiness,
+                            beautiful memories and countless reasons to smile.
+                            Never stop being the wonderful person you are!
+                        </p>
+
+                        <div class="surprise-footer">
+                            WITH WARM WISHES ✨
+                        </div>
+
+                    </div>
+
+                    <canvas id="scratchCanvas"></canvas>
+
+                </div>
+
+            </div>
+
+            <div class="scratch-progress">
+                <div class="progress-track">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+
+                <p id="progressText">Scratch to reveal your surprise · 0%</p>
+            </div>
+
+            <div class="scratch-actions">
+                <button class="secondary-button" id="resetButton">
+                    ↻ TRY AGAIN
+                </button>
+            </div>
+
+            <div class="reveal-message hidden" id="revealMessage">
+                <span>🎉</span>
+                <h2>Surprise Unlocked!</h2>
+                <p>You discovered your hidden message!</p>
+            </div>
+
+            <a href="/games" class="home-link">← Back to Games Zone</a>
+
+        </section>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='js/game_scratch.js') }}"></script>
+
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Spotlight | TIMELESS</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/cinematic_spotlight.css') }}">
+</head>
+
+<body>
+
+    <div class="spotlight-particles" id="spotlightParticles"></div>
+
+    <header class="spotlight-header">
+        <a href="/cinematic" class="back-button">← Back to Cinematic World</a>
+        <div class="header-brand">TIMELESS</div>
+    </header>
+
+    <main class="spotlight-container">
+
+        <section class="spotlight-intro">
+
+            <span class="eyebrow">EXPERIENCE 04</span>
+
+            <h1>GOLDEN <span>SPOTLIGHT</span></h1>
+
+            <p>
+                Every memory deserves its own moment in the spotlight.
+            </p>
+
+            <div class="golden-divider">✦ ───── ✦ ───── ✦</div>
+
+            <button id="enterSpotlight" class="enter-button">
+                ✦ ENTER THE SPOTLIGHT
+            </button>
+
+        </section>
+
+        <section class="spotlight-stage" id="spotlightStage">
+
+            <div class="spotlight-beam"></div>
+
+            <div class="spotlight-glow"></div>
+
+            <div class="spotlight-frame" id="spotlightFrame">
+
+                <div class="spotlight-placeholder" id="spotlightPlaceholder">
+
+                    <div class="placeholder-star">✦</div>
+
+                    <h2>Waiting for a Beautiful Memory</h2>
+
+                    <p>
+                        Add photos to Deepika's photo folder
+                        and let every memory shine.
+                    </p>
+
+                </div>
+
+                <img
+                    id="spotlightPhoto"
+                    class="spotlight-photo"
+                    src=""
+                    alt="Memory in Golden Spotlight"
+                >
+
+                <div class="spotlight-overlay"></div>
+
+                <div class="spotlight-caption" id="spotlightCaption">
+                    A moment worth remembering
+                </div>
+
+                <div class="spotlight-counter" id="spotlightCounter">
+                    00 / 00
+                </div>
+
+                <button
+                    id="fullscreenButton"
+                    class="fullscreen-button"
+                    title="View Fullscreen"
+                >
+                    ⛶
+                </button>
+
+            </div>
+
+            <div class="stage-floor"></div>
+
+        </section>
+
+        <section class="spotlight-controls">
+
+            <button id="previousSpotlight" class="control-button">
+                ❮ Previous
+            </button>
+
+            <button id="playSpotlight" class="play-button">
+                ▶ Play
+            </button>
+
+            <button id="nextSpotlight" class="control-button">
+                Next ❯
+            </button>
+
+        </section>
+
+        <section class="spotlight-progress">
+
+            <div class="progress-labels">
+                <span>MEMORIES UNDER THE SPOTLIGHT</span>
+                <span id="spotlightProgressText">0%</span>
+            </div>
+
+            <div class="progress-track">
+                <div class="progress-fill" id="spotlightProgressFill"></div>
+            </div>
+
+        </section>
+
+        <footer class="spotlight-footer">
+
+            <p>
+                Some memories don't need words.
+                They simply need a little light.
+            </p>
+
+            <span>GOLDEN MOMENTS • TIMELESS</span>
+
+        </footer>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='js/cinematic_spotlight.js') }}"></script>
+
+</body>
+</html>

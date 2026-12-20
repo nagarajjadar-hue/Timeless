@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hidden Friendship Messages | TIMELESS</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/special_hidden.css') }}">
+</head>
+<body>
+
+    <div class="particles" id="particles"></div>
+
+    <a href="/special" class="back-button">← BACK TO SPECIAL CORNER</a>
+
+    <main class="hidden-container">
+
+        <header class="hero">
+            <span class="eyebrow">SOMETHING SPECIAL IS HIDDEN HERE</span>
+            <h1>HIDDEN <span>MESSAGES</span></h1>
+            <p>Little words, thoughtful surprises and friendship notes waiting to be discovered.</p>
+        </header>
+
+        <section class="intro-section">
+            <div class="intro-icon">💌</div>
+            <h2>A LITTLE NOTE FOR YOU, DEEPU</h2>
+            <p>
+                Not every beautiful message needs to be announced.
+                Some are better when discovered unexpectedly.
+                Choose an envelope and see what's waiting inside.
+            </p>
+        </section>
+
+        <section class="envelope-section">
+
+            <div class="envelope-grid" id="envelopeGrid">
+
+                <button class="envelope-card" data-index="0">
+                    <span class="envelope-number">01</span>
+                    <span class="envelope-icon">✉️</span>
+                    <span class="envelope-label">OPEN WHEN YOU SMILE</span>
+                    <span class="envelope-action">TAP TO DISCOVER</span>
+                </button>
+
+                <button class="envelope-card" data-index="1">
+                    <span class="envelope-number">02</span>
+                    <span class="envelope-icon">💌</span>
+                    <span class="envelope-label">A FRIENDSHIP NOTE</span>
+                    <span class="envelope-action">TAP TO DISCOVER</span>
+                </button>
+
+                <button class="envelope-card" data-index="2">
+                    <span class="envelope-number">03</span>
+                    <span class="envelope-icon">🌻</span>
+                    <span class="envelope-label">A LITTLE REMINDER</span>
+                    <span class="envelope-action">TAP TO DISCOVER</span>
+                </button>
+
+                <button class="envelope-card" data-index="3">
+                    <span class="envelope-number">04</span>
+                    <span class="envelope-icon">🎁</span>
+                    <span class="envelope-label">UNEXPECTED SURPRISE</span>
+                    <span class="envelope-action">TAP TO DISCOVER</span>
+                </button>
+
+                <button class="envelope-card" data-index="4">
+                    <span class="envelope-number">05</span>
+                    <span class="envelope-icon">🌙</span>
+                    <span class="envelope-label">READ ON A QUIET DAY</span>
+                    <span class="envelope-action">TAP TO DISCOVER</span>
+                </button>
+
+                <button class="envelope-card" data-index="5">
+                    <span class="envelope-number">06</span>
+                    <span class="envelope-icon">✨</span>
+                    <span class="envelope-label">ONE LAST SECRET</span>
+                    <span class="envelope-action">TAP TO DISCOVER</span>
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="message-overlay" id="messageOverlay">
+
+            <div class="message-popup">
+
+                <button class="close-button" id="closeButton" aria-label="Close">×</button>
+
+                <div class="popup-icon" id="popupIcon">💌</div>
+
+                <span class="popup-label">A MESSAGE JUST FOR YOU</span>
+
+                <h2 id="popupTitle">A Little Surprise</h2>
+
+                <p id="popupText"></p>
+
+                <span class="popup-number" id="popupNumber">MESSAGE 01</span>
+
+                <button class="close-message-button" id="closeMessageButton">
+                    KEEP THIS LITTLE SMILE ✨
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="progress-section">
+            <p>MESSAGES DISCOVERED</p>
+            <div class="progress-track">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <span id="progressText">0 / 6 DISCOVERED</span>
+        </section>
+
+        <section class="closing-message" id="closingMessage">
+            <div>🌟</div>
+            <h2>YOU FOUND THEM ALL!</h2>
+            <p>
+                Six little messages, six different thoughts.
+                Keep this reminder: genuine friendship is always worth appreciating.
+            </p>
+            <button id="replayButton">DISCOVER THEM AGAIN ↻</button>
+        </section>
+
+        <footer>
+            <p>Some messages are small, but the thought behind them is beautiful.</p>
+            <span>TIMELESS · FRIENDSHIP EDITION</span>
+        </footer>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='js/special_hidden.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Special Birthday Note | TIMELESS</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/special_note.css') }}">
+</head>
+
+<body>
+
+    <div class="particles" id="particles"></div>
+
+    <a href="/special" class="back-button">← BACK TO SPECIAL CORNER</a>
+
+    <main class="page-container">
+
+        <section class="intro" id="intro">
+
+            <div class="small-label">A LITTLE SOMETHING FOR YOU</div>
+
+            <h1>A SPECIAL <span>BIRTHDAY NOTE</span></h1>
+
+            <p>
+                Some words deserve a beautiful little moment.
+                This one is especially for you, Deepu.
+            </p>
+
+        </section>
+
+
+        <section class="letter-area">
+
+            <div class="envelope-wrapper" id="envelopeWrapper">
+
+                <div class="envelope" id="envelope">
+
+                    <div class="envelope-back"></div>
+
+                    <div class="letter-preview">
+                        <div class="preview-decoration">✦</div>
+                        <p>A LITTLE NOTE</p>
+                        <span>For Deepika</span>
+                    </div>
+
+                    <div class="envelope-front"></div>
+
+                    <div class="envelope-flap"></div>
+
+                    <div class="wax-seal" id="waxSeal">
+                        <span>✦</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="open-instruction" id="openInstruction">
+                ✦ TAP THE ENVELOPE TO OPEN YOUR NOTE ✦
+            </p>
+
+
+            <article class="message-card" id="messageCard">
+
+                <div class="card-top-decoration">✦ ✧ ✦</div>
+
+                <div class="letter-heading">
+                    A NOTE FOR YOU
+                </div>
+
+                <h2>Dear <span>Deepu,</span></h2>
+
+                <div class="message-content" id="messageContent"></div>
+
+                <div class="signature">
+                    <span>With warm wishes,</span>
+                    <strong>A Friend ✦</strong>
+                </div>
+
+                <div class="card-bottom-decoration">✦</div>
+
+            </article>
+
+        </section>
+
+
+        <section class="action-area" id="actionArea">
+
+            <button id="replayButton" class="replay-button">
+                ↻ READ AGAIN
+            </button>
+
+            <a href="/special" class="home-button">
+                BACK TO SPECIAL CORNER
+            </a>
+
+        </section>
+
+
+        <footer>
+            TIMELESS <span>✦</span> MADE WITH CARE
+        </footer>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='js/special_note.js') }}"></script>
+
+</body>
+</html>

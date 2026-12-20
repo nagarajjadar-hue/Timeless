@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Happiness | TIMELESS</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/special_happiness.css') }}">
+</head>
+<body>
+
+    <div class="particles" id="particles"></div>
+
+    <a href="/special" class="back-button">← BACK TO SPECIAL CORNER</a>
+
+    <main class="happiness-container">
+
+        <header class="hero">
+            <span class="eyebrow">A LITTLE BOX OF JOY</span>
+            <h1>RANDOM <span>HAPPINESS</span></h1>
+            <p>Little surprises, unexpected smiles and beautiful thoughts for you, Deepu.</p>
+        </header>
+
+        <section class="message-area">
+
+            <div class="sparkle sparkle-one">✦</div>
+            <div class="sparkle sparkle-two">✧</div>
+            <div class="sparkle sparkle-three">✦</div>
+
+            <div class="message-card" id="messageCard">
+
+                <div class="gift-icon" id="messageIcon">🎁</div>
+
+                <span class="message-label">YOUR LITTLE MOMENT OF JOY</span>
+
+                <h2 id="messageTitle">A Surprise Is Waiting...</h2>
+
+                <p id="messageText">
+                    Every click brings a different little reason to smile.
+                </p>
+
+                <span class="message-number" id="messageNumber">SURPRISE 01</span>
+
+            </div>
+
+            <button class="surprise-button" id="surpriseButton">
+                ✨ GIVE ME A SURPRISE
+            </button>
+
+            <p class="hint-text">You never know what lovely thought comes next!</p>
+
+        </section>
+
+        <section class="counter-section">
+            <span>UNIQUE SURPRISES DISCOVERED</span>
+            <h2 id="discoveredCount">0</h2>
+        </section>
+
+        <footer>
+            <p>Because every day deserves at least one little smile. 💜</p>
+            <span>TIMELESS · MADE WITH CARE</span>
+        </footer>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='js/special_happiness.js') }}"></script>
+</body>
+</html>

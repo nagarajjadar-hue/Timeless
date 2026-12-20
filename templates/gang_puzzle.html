@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090610">
+
+    <title>Gang Memory Puzzle | TIMELESS</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/gang_puzzle.css') }}">
+</head>
+
+<body>
+
+<div class="background-glow glow-one"></div>
+<div class="background-glow glow-two"></div>
+
+<div class="particles" id="particles"></div>
+
+<nav class="navbar">
+
+    <a href="{{ url_for('gang') }}" class="nav-link">
+        ← Back to Gang
+    </a>
+
+    <div class="nav-logo">TIMELESS</div>
+
+    <a href="{{ url_for('home') }}" class="nav-link">
+        Home
+    </a>
+
+</nav>
+
+<header class="hero">
+
+    <span class="eyebrow">A LITTLE CHALLENGE OF MEMORIES</span>
+
+    <h1>GANG <span>MEMORY</span> PUZZLE</h1>
+
+    <p>
+        Some memories are worth putting together.<br>
+        Can you bring this picture back to life?
+    </p>
+
+    <div class="hero-line"></div>
+
+</header>
+
+<main class="puzzle-container">
+
+    <section class="puzzle-intro">
+
+        <span class="small-label">PIECE BY PIECE</span>
+
+        <h2>Put Our Memories Together</h2>
+
+        <p>
+            Arrange all nine pieces to reveal the hidden gang memory.
+        </p>
+
+    </section>
+
+    <!-- PUZZLE INFORMATION -->
+
+    <section class="game-info">
+
+        <div class="info-card">
+
+            <span class="info-label">MOVES</span>
+
+            <strong id="moveCount">0</strong>
+
+        </div>
+
+        <div class="info-card">
+
+            <span class="info-label">PUZZLE</span>
+
+            <strong>3 × 3</strong>
+
+        </div>
+
+        <div class="info-card">
+
+            <span class="info-label">STATUS</span>
+
+            <strong id="gameStatus">READY</strong>
+
+        </div>
+
+    </section>
+
+    <!-- PUZZLE BOARD -->
+
+    <section class="game-area">
+
+        <div class="puzzle-board-wrapper">
+
+            <div class="puzzle-board" id="puzzleBoard">
+
+                <!-- Puzzle pieces will load here -->
+
+            </div>
+
+            <div class="loading-message" id="loadingMessage">
+                Preparing your memory puzzle...
+            </div>
+
+        </div>
+
+        <div class="game-controls">
+
+            <button class="control-btn shuffle-btn" id="shuffleBtn">
+                ↻ SHUFFLE
+            </button>
+
+            <button class="control-btn restart-btn" id="restartBtn">
+                ⟳ RESTART
+            </button>
+
+        </div>
+
+        <p class="game-hint">
+            Drag a piece onto another piece to swap them.
+            You can also click two pieces to exchange their positions.
+        </p>
+
+    </section>
+
+    <!-- EMPTY STATE -->
+
+    <section class="empty-state" id="emptyState">
+
+        <div class="empty-icon">✦</div>
+
+        <h2>Memories Are Waiting</h2>
+
+        <p>
+            Your gang photographs will appear here.
+            Add your photos to the gang images folder
+            and this puzzle will be ready to play.
+        </p>
+
+        <span>FRIENDSHIP · FUN · MEMORIES</span>
+
+    </section>
+
+    <!-- COMPLETION MESSAGE -->
+
+    <section class="completion-overlay" id="completionOverlay">
+
+        <div class="completion-card">
+
+            <div class="completion-star">✦</div>
+
+            <span class="completion-label">MEMORY RESTORED</span>
+
+            <h2>Beautifully Put Together!</h2>
+
+            <p>
+                Just like these puzzle pieces,
+                every friend makes our memories complete.
+            </p>
+
+            <div class="final-moves">
+                MOVES: <strong id="finalMoves">0</strong>
+            </div>
+
+            <button class="control-btn play-again-btn" id="playAgainBtn">
+                PLAY AGAIN ↻
+            </button>
+
+            <a href="{{ url_for('gang') }}" class="back-link">
+                BACK TO OUR GANG
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+
+    <div class="footer-star">✦</div>
+
+    <p>Every piece has a place in our story.</p>
+
+    <span>TIMELESS · OUR GANG MEMORIES</span>
+
+</footer>
+
+<script src="{{ url_for('static', filename='js/gang_puzzle.js') }}"></script>
+
+</body>
+</html>
